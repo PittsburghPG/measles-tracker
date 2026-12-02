@@ -804,6 +804,45 @@ fetch_age_group_snapshot <- function(ctx) {
   decode_dsr_categorical(query_pbi_visual(ctx, vc)) |> rename(age_group = category)
 }
 
+# The "Community Transmission" tab's county list: a one-column table filtered
+# to activetx = 'Community Transmission', i.e. counties where PDOH says
+# measles is spreading locally. Found by that filter rather than a visual ID.
+find_transmission_visual <- function(exploration) {
+  for (section in exploration$sections) {
+    for (vc in section$visualContainers) {
+      if (is.null(vc$query)) next
+      cfg <- tryCatch(fromJSON(vc$config, simplifyVector = FALSE), error = function(e) NULL)
+      if (!identical(cfg$singleVisual$visualType, "tableEx")) next
+      if (str_detect(vc$query, fixed('"Property":"activetx"')) &&
+          str_detect(vc$query, fixed("'Community Transmission'"))) {
+        return(vc)
+      }
+    }
+  }
+  NULL
+}
+
+fetch_transmission_counties <- function(ctx) {
+  vc <- find_transmission_visual(ctx$exploration)
+  if (is.null(vc)) {
+    stop(
+      "No 'Community Transmission' county table found in the Power BI report. ",
+      "The dashboard layout may have changed — check the embed or update fetch_transmission_counties()."
+    )
+  }
+  dsr <- query_pbi_visual(ctx, vc)
+  dm0 <- NULL
+  for (ph in dsr$DS[[1]]$PH) {
+    if (!is.null(ph$DM0)) { dm0 <- ph$DM0; break }
+  }
+  # No DM0 at all means no county is currently flagged.
+  if (is.null(dm0)) return(character(0))
+
+  counties <- vapply(dm0, function(row) if (is.null(row$G0)) NA_character_ else row$G0, character(1))
+  if (anyNA(counties)) stop("Unexpected row shape in the Community Transmission table")
+  sort(unique(counties))
+}
+
 # ---------------------------------------------------------------------------
 # TSV helpers
 # ---------------------------------------------------------------------------
@@ -1216,21 +1255,22 @@ build_new_age_group_rows <- function(snapshot, existing) {
 # fully self-contained file with nothing else to fetch or cache. See README.
 # ---------------------------------------------------------------------------
 
-# Replace the JS between the "/* SCRAPER-DATA-START */" and
-# "/* SCRAPER-DATA-END */" markers in an embed file with freshly generated
-# lines, leaving the surrounding markup/styling/chart code untouched.
-inject_embed_data <- function(path, js_lines) {
+# Replace the JS between a "/* <marker>-START */" and "/* <marker>-END */"
+# comment pair in an embed file (by default the SCRAPER-DATA pair) with
+# freshly generated lines, leaving the surrounding markup/styling/chart code
+# untouched.
+inject_embed_data <- function(path, js_lines, marker = "SCRAPER-DATA") {
   lines     <- readLines(path, warn = FALSE)
-  start_idx <- which(str_detect(lines, fixed("SCRAPER-DATA-START")))
-  end_idx   <- which(str_detect(lines, fixed("SCRAPER-DATA-END")))
+  start_idx <- which(str_detect(lines, fixed(paste0(marker, "-START"))))
+  end_idx   <- which(str_detect(lines, fixed(paste0(marker, "-END"))))
 
   if (length(start_idx) != 1 || length(end_idx) != 1 || end_idx <= start_idx) {
-    stop("Could not find a single SCRAPER-DATA marker pair in '", path, "'")
+    stop("Could not find a single ", marker, " marker pair in '", path, "'")
   }
 
   updated <- c(lines[seq_len(start_idx)], js_lines, lines[end_idx:length(lines)])
   writeLines(updated, path)
-  message("Updated embed data in '", path, "'")
+  message("Updated ", marker, " block in '", path, "'")
 }
 
 # Per-county year-to-date total, mirroring the map's caseData shape.
@@ -1257,6 +1297,22 @@ update_total_map_embed <- function(case_data, total_cases, last_updated, path) {
     "  };"
   )
   inject_embed_data(path, js_lines)
+}
+
+# Lives in its own SCRAPER-TRANSMISSION block so that if the fetch fails,
+# the map keeps the last list we got instead of losing it.
+update_transmission_embed <- function(counties, path) {
+  quoted <- sprintf('"%s"', counties)
+  chunks <- split(quoted, ceiling(seq_along(quoted) / 6))
+  body   <- vapply(chunks, paste, character(1), collapse = ", ")
+  body[-length(body)] <- paste0(body[-length(body)], ",")
+
+  js_lines <- c(
+    "const TRANSMISSION_COUNTIES = [",
+    if (length(body) > 0) paste0("  ", body),
+    "];"
+  )
+  inject_embed_data(path, js_lines, marker = "SCRAPER-TRANSMISSION")
 }
 
 update_weekly_embed <- function(weekly, path) {
@@ -1362,6 +1418,16 @@ tryCatch({
     }
     if (file.exists(MAP_TOTAL_EMBED_HTML)) {
       update_total_map_embed(case_data, total_cases, last_updated, MAP_TOTAL_EMBED_HTML)
+
+      # Non-fatal, like the age-group update: on failure the map keeps its
+      # previous transmission list.
+      tryCatch({
+        transmission <- fetch_transmission_counties(pbi_ctx)
+        message("Community transmission in ", length(transmission), " counties: ", paste(transmission, collapse = ", "))
+        update_transmission_embed(transmission, MAP_TOTAL_EMBED_HTML)
+      }, error = function(e) {
+        message("WARNING: Community transmission update failed — ", conditionMessage(e))
+      })
     }
 
     weekly_for_embed <- weekly_tsv |>
