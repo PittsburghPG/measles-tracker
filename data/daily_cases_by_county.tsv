@@ -1,544 +1,544 @@
-date	county	new_cases	cumulative_cases	cumulative_outbreak_cases	source	outbreak
-2026-01-30	Lancaster	5	5	5	https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/2026%20HAN/2026-817-2-3-ADV-%20Measles.pdf	1
-2026-02-04	Montgomery	1	1	1		1
-2026-02-12	Lancaster	1	6	6		1
-2026-02-12	Chester	1	1	1		1
-2026-02-24	Lancaster	1	7	7		1
-2026-02-24	Montgomery	2	3	3		1
-2026-02-26	Lancaster	1	8	8		1
-2026-04-23	Lebanon	1	1	1	https://www.inquirer.com/health/measles-lebanon-county-pennsylvania-vaccination-rates-20260506.html	2
-2026-04-27	Lancaster	2	10	2	https://lancasteronline.com/news/ephrata/2-ephrata-mennonite-school-students-diagnosed-with-measles-have-since-recovered/article_4f7cb1c3-4520-4518-bb6f-2069f2a39e72.html	2
-2026-04-30	Lebanon	2	3	3		2
-2026-05-06	Lebanon	8	11	11		2
-2026-05-07	Lebanon	1	12	12		2
-2026-05-15	Lancaster	3	13	5	https://www.inquirer.com/health/measles-outbreak-pennsylvania-lebanon-lancaster-berks-counties-cases-20260515.html	2
-2026-05-15	Berks	1	1	1	https://www.inquirer.com/health/measles-outbreak-pennsylvania-lebanon-lancaster-berks-counties-cases-20260515.html	2
-2026-05-22	Lebanon	2	14	14	https://www.inquirer.com/health/measles-outbreak-pennsylvania-cases-20260522.html	2
-2026-05-22	Lancaster	1	14	6	https://www.inquirer.com/health/measles-outbreak-pennsylvania-cases-20260522.html	2
-2026-05-22	Dauphin	1	1	1	https://www.inquirer.com/health/measles-outbreak-pennsylvania-cases-20260522.html	2
-2026-05-26	Lancaster	3	17	9	PDOH Email	2
-2026-05-29	Lancaster	1	18	10	PDOH Email	2
-2026-06-02	Lancaster	5	23	15	PDOH Email	2
-2026-06-02	Dauphin	1	2	2	PDOH Email	2
-2026-06-03	Lancaster	6	29	21	PDOH Email	2
-2026-06-05	Lebanon	5	19	19	PDOH Email	2
-2026-06-05	Lancaster	5	34	26	PDOH Email	2
-2026-06-08	Lancaster	2	36	28	Scrape of PDOH measles webpage	2
-2026-06-12	Lancaster	3	39	31	Scrape of PDOH measles webpage	2
-2026-06-15	Lancaster	1	40	32	Scrape of PDOH measles webpage	2
-2026-06-17	Lebanon	1	20	20	Scrape of PDOH measles webpage	2
-2026-06-22	Berks	1	2	2	Scrape of PDOH measles webpage	2
-2026-06-22	Lancaster	4	44	36	Scrape of PDOH measles webpage	2
-2026-06-22	York	1	1	1	Scrape of PDOH measles webpage	2
-2026-06-24	Lancaster	2	46	38	Scrape of PDOH measles webpage	2
-2026-06-24	Northumberland	6	6	6	Manual correction — missed by scraper, confirmed via PDOH	2
-2026-06-26	Lancaster	3	49	41	Scrape of PDOH measles webpage	2
-2026-06-29	Chester	1	2	1	Scrape of PDOH measles webpage	2
-2026-06-29	Lancaster	2	51	43	Scrape of PDOH measles webpage	2
-2026-07-01	Chester	1	3	2	Scrape of PDOH measles webpage	2
-2026-07-01	York	1	2	2	Scrape of PDOH measles webpage	2
-2026-07-06	Berks	1	3	3	Scrape of PDOH measles webpage	2
-2026-07-06	Lancaster	5	56	48	Scrape of PDOH measles webpage	2
-2026-07-08	Chester	2	5	4	Scrape of PDOH measles webpage	2
-2026-07-08	Lancaster	4	60	52	Scrape of PDOH measles webpage	2
-2026-07-24	Berks	1	4	4	Scrape of PDOH measles webpage	2
-2026-07-24	Chester	9	14	13	Scrape of PDOH measles webpage	2
-2026-07-24	Indiana	1	1	1	Scrape of PDOH measles webpage	2
-2026-07-24	Lancaster	23	83	75	Scrape of PDOH measles webpage	2
-2026-07-24	Mifflin	1	1	1	Scrape of PDOH measles webpage	2
-2026-07-24	Snyder	1	1	1	Scrape of PDOH measles webpage	2
-2026-07-24	York	2	4	4	Scrape of PDOH measles webpage	2
-2026-07-27	Lancaster	1	84	76	Scrape of PDOH measles webpage	2
-2026-07-27	York	2	6	6	Scrape of PDOH measles webpage	2
-2026-07-29	Bedford	1	1	1	Scrape of PDOH measles webpage	2
-2026-07-29	Chester	3	17	16	Scrape of PDOH measles webpage	2
-2026-07-29	Indiana	2	3	3	Scrape of PDOH measles webpage	2
-2026-07-29	Lancaster	8	92	84	Scrape of PDOH measles webpage	2
-2026-07-29	Northumberland	1	7	7	Scrape of PDOH measles webpage	2
-2026-07-29	Perry	1	1	1	Scrape of PDOH measles webpage	2
-2026-07-31	Chester	2	19	18	Scrape of PDOH measles webpage	2
-2026-07-31	Lancaster	6	98	90	Scrape of PDOH measles webpage	2
-2026-07-31	York	1	7	7	Scrape of PDOH measles webpage	2
-2026-08-03	Chester	1	20	19	Scrape of PDOH measles webpage	2
-2026-08-03	Lancaster	6	104	96	Scrape of PDOH measles webpage	2
-2026-08-03	Lehigh	2	2	2	Scrape of PDOH measles webpage	2
-2026-08-05	Centre	1	1	1	Scrape of PDOH measles webpage	2
-2026-08-05	Chester	1	21	20	Scrape of PDOH measles webpage	2
-2026-08-05	Clarion	1	1	1	Scrape of PDOH measles webpage	2
-2026-08-05	Jefferson	1	1	1	Scrape of PDOH measles webpage	2
-2026-08-05	Lancaster	12	116	108	Scrape of PDOH measles webpage	2
-2026-08-05	Mifflin	3	4	4	Scrape of PDOH measles webpage	2
-2026-08-05	Perry	3	4	4	Scrape of PDOH measles webpage	2
-2026-08-05	Snyder	1	2	2	Scrape of PDOH measles webpage	2
-2026-08-05	York	3	10	10	Scrape of PDOH measles webpage	2
-2026-08-07	Centre	1	2	2	Scrape of PDOH measles webpage	2
-2026-08-07	Chester	1	22	21	Scrape of PDOH measles webpage	2
-2026-08-07	Jefferson	2	3	3	Scrape of PDOH measles webpage	2
-2026-08-07	Lancaster	16	132	124	Scrape of PDOH measles webpage	2
-2026-08-07	Mifflin	2	6	6	Scrape of PDOH measles webpage	2
-2026-08-07	York	2	12	12	Scrape of PDOH measles webpage	2
-2026-08-10	Chester	1	23	22	Scrape of PDOH measles webpage	2
-2026-08-10	Clearfield	2	2	2	Scrape of PDOH measles webpage	2
-2026-08-10	Jefferson	1	4	4	Scrape of PDOH measles webpage	2
-2026-08-10	Lancaster	1	133	125	Scrape of PDOH measles webpage	2
-2026-08-10	Snyder	1	3	3	Scrape of PDOH measles webpage	2
-2026-08-12	Centre	1	3	3	Scrape of PDOH measles webpage	2
-2026-08-12	Chester	3	26	25	Scrape of PDOH measles webpage	2
-2026-08-12	Clarion	1	2	2	Scrape of PDOH measles webpage	2
-2026-08-12	Clearfield	1	3	3	Scrape of PDOH measles webpage	2
-2026-08-12	Huntingdon	1	1	1	Scrape of PDOH measles webpage	2
-2026-08-12	Lancaster	12	145	137	Scrape of PDOH measles webpage	2
-2026-08-12	Mifflin	5	11	11	Scrape of PDOH measles webpage	2
-2026-08-12	York	2	14	14	Scrape of PDOH measles webpage	2
-2026-08-14	Centre	3	6	6	Scrape of PDOH measles webpage	2
-2026-08-14	Chester	11	37	36	Scrape of PDOH measles webpage	2
-2026-08-14	Clearfield	1	4	4	Scrape of PDOH measles webpage	2
-2026-08-14	Dauphin	1	3	3	Scrape of PDOH measles webpage	2
-2026-08-14	Indiana	1	4	4	Scrape of PDOH measles webpage	2
-2026-08-14	Lancaster	16	161	153	Scrape of PDOH measles webpage	2
-2026-08-14	Mifflin	3	14	14	Scrape of PDOH measles webpage	2
-2026-08-14	Snyder	1	4	4	Scrape of PDOH measles webpage	2
-2026-08-14	York	1	15	15	Scrape of PDOH measles webpage	2
-2026-08-17	Centre	1	7	7	Scrape of PDOH measles webpage	2
-2026-08-17	Columbia	1	1	1	Scrape of PDOH measles webpage	2
-2026-08-17	Jefferson	2	6	6	Scrape of PDOH measles webpage	2
-2026-08-17	Lancaster	1	162	154	Scrape of PDOH measles webpage	2
-2026-08-17	Lycoming	1	1	1	Scrape of PDOH measles webpage	2
-2026-08-17	Mifflin	3	17	17	Scrape of PDOH measles webpage	2
-2026-08-17	Snyder	2	6	6	Scrape of PDOH measles webpage	2
-2026-08-19	Bedford	1	2	2	Scrape of PDOH measles webpage	2
-2026-08-19	Centre	3	10	10	Scrape of PDOH measles webpage	2
-2026-08-19	Chester	1	38	37	Scrape of PDOH measles webpage	2
-2026-08-19	Clearfield	3	7	7	Scrape of PDOH measles webpage	2
-2026-08-19	Clinton	1	1	1	Scrape of PDOH measles webpage	2
-2026-08-19	Elk	1	1	1	Scrape of PDOH measles webpage	2
-2026-08-19	Indiana	4	8	8	Scrape of PDOH measles webpage	2
-2026-08-19	Jefferson	1	7	7	Scrape of PDOH measles webpage	2
-2026-08-19	Lancaster	5	167	159	Scrape of PDOH measles webpage	2
-2026-08-19	Lebanon	1	21	21	Scrape of PDOH measles webpage	2
-2026-08-19	Mercer	1	1	1	Scrape of PDOH measles webpage	2
-2026-08-19	Mifflin	2	19	19	Scrape of PDOH measles webpage	2
-2026-08-19	Snyder	6	12	12	Scrape of PDOH measles webpage	2
-2026-08-19	Somerset	1	1	1	Scrape of PDOH measles webpage	2
-2026-08-19	Union	1	1	1	Scrape of PDOH measles webpage	2
-2026-08-19	Warren	1	1	1	Scrape of PDOH measles webpage	2
-2026-08-21	Centre	3	13	13	Scrape of PDOH measles webpage	2
-2026-08-21	Chester	3	41	40	Scrape of PDOH measles webpage	2
-2026-08-21	Clearfield	1	8	8	Scrape of PDOH measles webpage	2
-2026-08-21	Elk	3	4	4	Scrape of PDOH measles webpage	2
-2026-08-21	Jefferson	4	11	11	Scrape of PDOH measles webpage	2
-2026-08-21	Lancaster	14	181	173	Scrape of PDOH measles webpage	2
-2026-08-21	Mifflin	6	25	25	Scrape of PDOH measles webpage	2
-2026-08-21	Snyder	1	13	13	Scrape of PDOH measles webpage	2
-2026-08-21	Somerset	2	3	3	Scrape of PDOH measles webpage	2
-2026-08-21	Venango	1	1	1	Scrape of PDOH measles webpage	2
-2026-08-21	Warren	1	2	2	Scrape of PDOH measles webpage	2
-2026-08-24	Centre	1	14	14	Scrape of PDOH measles webpage	2
-2026-08-24	Clearfield	1	9	9	Scrape of PDOH measles webpage	2
-2026-08-24	Clinton	1	2	2	Scrape of PDOH measles webpage	2
-2026-08-24	Jefferson	1	12	12	Scrape of PDOH measles webpage	2
-2026-08-24	Lancaster	4	185	177	Scrape of PDOH measles webpage	2
-2026-08-24	Mercer	1	2	2	Scrape of PDOH measles webpage	2
-2026-08-24	Mifflin	4	29	29	Scrape of PDOH measles webpage	2
-2026-08-24	Potter	1	1	1	Scrape of PDOH measles webpage	2
-2026-08-26	Jefferson	3	15	15	Scrape of PDOH measles webpage	2
-2026-08-26	Lancaster	12	197	189	Scrape of PDOH measles webpage	2
-2026-08-26	Lycoming	1	2	2	Scrape of PDOH measles webpage	2
-2026-08-26	Mifflin	8	37	37	Scrape of PDOH measles webpage	2
-2026-08-26	Snyder	4	17	17	Scrape of PDOH measles webpage	2
-2026-08-26	Somerset	1	4	4	Scrape of PDOH measles webpage	2
-2026-08-26	Warren	1	3	3	Scrape of PDOH measles webpage	2
-2026-08-26	Westmoreland	1	1	1	Scrape of PDOH measles webpage	2
-2026-08-28	Centre	1	15	15	Scrape of PDOH measles webpage	2
-2026-08-28	Chester	2	43	42	Scrape of PDOH measles webpage	2
-2026-08-28	Franklin	1	1	1	Scrape of PDOH measles webpage	2
-2026-08-28	Jefferson	1	16	16	Scrape of PDOH measles webpage	2
-2026-08-28	Lancaster	13	210	202	Scrape of PDOH measles webpage	2
-2026-08-28	Lycoming	1	3	3	Scrape of PDOH measles webpage	2
-2026-08-28	Mercer	1	3	3	Scrape of PDOH measles webpage	2
-2026-08-28	Mifflin	6	43	43	Scrape of PDOH measles webpage	2
-2026-08-28	Potter	3	4	4	Scrape of PDOH measles webpage	2
-2026-08-28	Snyder	4	21	21	Scrape of PDOH measles webpage	2
-2026-08-28	Union	1	2	2	Scrape of PDOH measles webpage	2
-2026-08-28	York	2	17	17	Scrape of PDOH measles webpage	2
-2026-08-31	Adams	1	1	1	Scrape of PDOH measles webpage	2
-2026-08-31	Chester	7	50	49	Scrape of PDOH measles webpage	2
-2026-08-31	Clearfield	1	10	10	Scrape of PDOH measles webpage	2
-2026-08-31	Cumberland	1	1	1	Scrape of PDOH measles webpage	2
-2026-08-31	Franklin	1	2	2	Scrape of PDOH measles webpage	2
-2026-08-31	Jefferson	2	18	18	Scrape of PDOH measles webpage	2
-2026-08-31	Lancaster	17	227	219	Scrape of PDOH measles webpage	2
-2026-08-31	Montour	1	1	1	Scrape of PDOH measles webpage	2
-2026-08-31	Snyder	1	22	22	Scrape of PDOH measles webpage	2
-2026-08-31	Somerset	1	5	5	Scrape of PDOH measles webpage	2
-2026-08-31	Union	2	4	4	Scrape of PDOH measles webpage	2
-2026-08-31	York	2	19	19	Scrape of PDOH measles webpage	2
-2026-09-02	Armstrong	1	1	1	Scrape of PDOH measles webpage	2
-2026-09-02	Centre	2	17	17	Scrape of PDOH measles webpage	2
-2026-09-02	Chester	2	52	51	Scrape of PDOH measles webpage	2
-2026-09-02	Clarion	1	3	3	Scrape of PDOH measles webpage	2
-2026-09-02	Clearfield	2	12	12	Scrape of PDOH measles webpage	2
-2026-09-02	Dauphin	1	4	4	Scrape of PDOH measles webpage	2
-2026-09-02	Indiana	1	9	9	Scrape of PDOH measles webpage	2
-2026-09-02	Jefferson	5	23	23	Scrape of PDOH measles webpage	2
-2026-09-02	Lancaster	15	242	234	Scrape of PDOH measles webpage	2
-2026-09-02	McKean	2	2	2	Scrape of PDOH measles webpage	2
-2026-09-02	Mercer	1	4	4	Scrape of PDOH measles webpage	2
-2026-09-02	Mifflin	6	49	49	Scrape of PDOH measles webpage	2
-2026-09-02	Snyder	1	23	23	Scrape of PDOH measles webpage	2
-2026-09-02	Somerset	1	6	6	Scrape of PDOH measles webpage	2
-2026-09-02	Warren	1	4	4	Scrape of PDOH measles webpage	2
-2026-09-02	York	1	20	20	Scrape of PDOH measles webpage	2
-2026-09-04	Cambria	1	1	1	Scrape of PDOH measles webpage	2
-2026-09-04	Chester	4	56	55	Scrape of PDOH measles webpage	2
-2026-09-04	Clarion	2	5	5	Scrape of PDOH measles webpage	2
-2026-09-04	Clinton	2	4	4	Scrape of PDOH measles webpage	2
-2026-09-04	Indiana	1	10	10	Scrape of PDOH measles webpage	2
-2026-09-04	Jefferson	1	24	24	Scrape of PDOH measles webpage	2
-2026-09-04	Lancaster	4	246	238	Scrape of PDOH measles webpage	2
-2026-09-04	McKean	1	3	3	Scrape of PDOH measles webpage	2
-2026-09-04	Mifflin	8	57	57	Scrape of PDOH measles webpage	2
-2026-09-04	Potter	2	6	6	Scrape of PDOH measles webpage	2
-2026-09-04	Snyder	1	24	24	Scrape of PDOH measles webpage	2
-2026-09-04	Somerset	6	12	12	Scrape of PDOH measles webpage	2
-2026-09-04	Warren	2	6	6	Scrape of PDOH measles webpage	2
-2026-09-04	York	2	22	22	Scrape of PDOH measles webpage	2
-2026-09-08	Lancaster	6	252	244	Scrape of PDOH measles webpage	2
-2026-09-08	McKean	1	4	4	Scrape of PDOH measles webpage	2
-2026-09-08	Mifflin	9	66	66	Scrape of PDOH measles webpage	2
-2026-09-08	York	1	23	23	Scrape of PDOH measles webpage	2
-2026-09-09	Chester	3	59	58	Scrape of PDOH measles webpage	2
-2026-09-09	Clearfield	1	13	13	Scrape of PDOH measles webpage	2
-2026-09-09	Lancaster	16	268	260	Scrape of PDOH measles webpage	2
-2026-09-09	Mifflin	3	69	69	Scrape of PDOH measles webpage	2
-2026-09-09	Northumberland	1	8	8	Scrape of PDOH measles webpage	2
-2026-09-09	Snyder	3	27	27	Scrape of PDOH measles webpage	2
-2026-09-09	Somerset	1	13	13	Scrape of PDOH measles webpage	2
-2026-09-09	Union	1	5	5	Scrape of PDOH measles webpage	2
-2026-09-09	York	1	24	24	Scrape of PDOH measles webpage	2
-2026-09-11	Centre	1	18	18	Scrape of PDOH measles webpage	2
-2026-09-11	Chester	6	65	64	Scrape of PDOH measles webpage	2
-2026-09-11	Clearfield	3	16	16	Scrape of PDOH measles webpage	2
-2026-09-11	Indiana	1	11	11	Scrape of PDOH measles webpage	2
-2026-09-11	Jefferson	2	26	26	Scrape of PDOH measles webpage	2
-2026-09-11	Lancaster	27	295	287	Scrape of PDOH measles webpage	2
-2026-09-11	McKean	4	8	8	Scrape of PDOH measles webpage	2
-2026-09-11	Mifflin	5	74	74	Scrape of PDOH measles webpage	2
-2026-09-11	Union	2	7	7	Scrape of PDOH measles webpage	2
-2026-09-11	Warren	1	7	7	Scrape of PDOH measles webpage	2
-2026-09-14	Bradford	1	1	1	Scrape of PDOH measles webpage	2
-2026-09-14	Centre	1	19	19	Scrape of PDOH measles webpage	2
-2026-09-14	Clearfield	3	19	19	Scrape of PDOH measles webpage	2
-2026-09-14	Columbia	1	2	2	Scrape of PDOH measles webpage	2
-2026-09-14	Dauphin	1	5	5	Scrape of PDOH measles webpage	2
-2026-09-14	Huntingdon	1	2	2	Scrape of PDOH measles webpage	2
-2026-09-14	Jefferson	2	28	28	Scrape of PDOH measles webpage	2
-2026-09-14	Lancaster	1	296	288	Scrape of PDOH measles webpage	2
-2026-09-14	Mifflin	5	79	79	Scrape of PDOH measles webpage	2
-2026-09-14	Snyder	1	28	28	Scrape of PDOH measles webpage	2
-2026-09-16	Chester	2	67	66	Scrape of PDOH measles webpage	2
-2026-09-16	Clarion	1	6	6	Scrape of PDOH measles webpage	2
-2026-09-16	Dauphin	1	6	6	Scrape of PDOH measles webpage	2
-2026-09-16	Franklin	1	3	3	Scrape of PDOH measles webpage	2
-2026-09-16	Jefferson	1	29	29	Scrape of PDOH measles webpage	2
-2026-09-16	Lancaster	20	316	308	Scrape of PDOH measles webpage	2
-2026-09-16	McKean	1	9	9	Scrape of PDOH measles webpage	2
-2026-09-16	Mercer	2	6	6	Scrape of PDOH measles webpage	2
-2026-09-16	Mifflin	4	83	83	Scrape of PDOH measles webpage	2
-2026-09-16	Montour	1	2	2	Scrape of PDOH measles webpage	2
-2026-09-16	Snyder	3	31	31	Scrape of PDOH measles webpage	2
-2026-09-16	York	1	25	25	Scrape of PDOH measles webpage	2
-2026-09-18	Chester	5	72	71	Scrape of PDOH measles webpage	2
-2026-09-18	Clinton	1	5	5	Scrape of PDOH measles webpage	2
-2026-09-18	Dauphin	1	7	7	Scrape of PDOH measles webpage	2
-2026-09-18	Indiana	3	14	14	Scrape of PDOH measles webpage	2
-2026-09-18	Jefferson	3	32	32	Scrape of PDOH measles webpage	2
-2026-09-18	Lancaster	8	324	316	Scrape of PDOH measles webpage	2
-2026-09-18	Mercer	1	7	7	Scrape of PDOH measles webpage	2
-2026-09-18	Mifflin	10	93	93	Scrape of PDOH measles webpage	2
-2026-09-18	Snyder	4	35	35	Scrape of PDOH measles webpage	2
-2026-09-21	Berks	1	5	5	Scrape of PDOH measles webpage	2
-2026-09-21	Chester	4	76	75	Scrape of PDOH measles webpage	2
-2026-09-21	Clarion	1	7	7	Scrape of PDOH measles webpage	2
-2026-09-21	Huntingdon	1	3	3	Scrape of PDOH measles webpage	2
-2026-09-21	Jefferson	1	33	33	Scrape of PDOH measles webpage	2
-2026-09-21	Mercer	8	15	15	Scrape of PDOH measles webpage	2
-2026-09-21	Schuylkill	1	1	1	Scrape of PDOH measles webpage	2
-2026-09-21	Snyder	1	36	36	Scrape of PDOH measles webpage	2
-2026-09-21	Union	1	8	8	Scrape of PDOH measles webpage	2
-2026-09-21	Warren	1	8	8	Scrape of PDOH measles webpage	2
-2026-09-21	York	7	32	32	Scrape of PDOH measles webpage	2
-2026-09-23	Armstrong	1	2	2	Scrape of PDOH measles webpage	2
-2026-09-23	Chester	2	78	77	Scrape of PDOH measles webpage	2
-2026-09-23	Clearfield	3	22	22	Scrape of PDOH measles webpage	2
-2026-09-23	Jefferson	3	36	36	Scrape of PDOH measles webpage	2
-2026-09-23	Lancaster	18	342	334	Scrape of PDOH measles webpage	2
-2026-09-23	Lycoming	1	4	4	Scrape of PDOH measles webpage	2
-2026-09-23	Mifflin	1	94	94	Scrape of PDOH measles webpage	2
-2026-09-23	Snyder	3	39	39	Scrape of PDOH measles webpage	2
-2026-09-23	Union	8	16	16	Scrape of PDOH measles webpage	2
-2026-09-23	Westmoreland	1	2	2	Scrape of PDOH measles webpage	2
-2026-09-25	Chester	4	82	81	Scrape of PDOH measles webpage	2
-2026-09-25	Clarion	1	8	8	Scrape of PDOH measles webpage	2
-2026-09-25	Clearfield	4	26	26	Scrape of PDOH measles webpage	2
-2026-09-25	Clinton	1	6	6	Scrape of PDOH measles webpage	2
-2026-09-25	Columbia	2	4	4	Scrape of PDOH measles webpage	2
-2026-09-25	Elk	2	6	6	Scrape of PDOH measles webpage	2
-2026-09-25	Franklin	1	4	4	Scrape of PDOH measles webpage	2
-2026-09-25	Jefferson	5	41	41	Scrape of PDOH measles webpage	2
-2026-09-25	Lancaster	17	359	351	Scrape of PDOH measles webpage	2
-2026-09-25	Mercer	3	18	18	Scrape of PDOH measles webpage	2
-2026-09-25	Mifflin	8	102	102	Scrape of PDOH measles webpage	2
-2026-09-25	Montour	1	3	3	Scrape of PDOH measles webpage	2
-2026-09-25	Northumberland	1	9	9	Scrape of PDOH measles webpage	2
-2026-09-25	Snyder	3	42	42	Scrape of PDOH measles webpage	2
-2026-09-25	Somerset	1	14	14	Scrape of PDOH measles webpage	2
-2026-09-25	Union	1	17	17	Scrape of PDOH measles webpage	2
-2026-09-28	Chester	1	83	82	Scrape of PDOH measles webpage	2
-2026-09-28	Clearfield	2	28	28	Scrape of PDOH measles webpage	2
-2026-09-28	Huntingdon	1	4	4	Scrape of PDOH measles webpage	2
-2026-09-28	Lancaster	4	363	355	Scrape of PDOH measles webpage	2
-2026-09-28	Mercer	1	19	19	Scrape of PDOH measles webpage	2
-2026-09-28	Mifflin	4	106	106	Scrape of PDOH measles webpage	2
-2026-09-30	Centre	2	21	21	Scrape of PDOH measles webpage	2
-2026-09-30	Clearfield	2	30	30	Scrape of PDOH measles webpage	2
-2026-09-30	Clinton	2	8	8	Scrape of PDOH measles webpage	2
-2026-09-30	Indiana	3	17	17	Scrape of PDOH measles webpage	2
-2026-09-30	Jefferson	1	42	42	Scrape of PDOH measles webpage	2
-2026-09-30	Lancaster	18	381	373	Scrape of PDOH measles webpage	2
-2026-09-30	Mercer	1	20	20	Scrape of PDOH measles webpage	2
-2026-09-30	Mifflin	10	116	116	Scrape of PDOH measles webpage	2
-2026-09-30	Union	1	18	18	Scrape of PDOH measles webpage	2
-2026-09-30	York	1	33	33	Scrape of PDOH measles webpage	2
-2026-09-30	Snyder	-1	41	41	Scrape of PDOH measles webpage	2
-2026-10-02	Berks	1	6	6	Scrape of PDOH measles webpage	2
-2026-10-02	Clarion	1	9	9	Scrape of PDOH measles webpage	2
-2026-10-02	Clearfield	3	33	33	Scrape of PDOH measles webpage	2
-2026-10-02	Clinton	8	16	16	Scrape of PDOH measles webpage	2
-2026-10-02	Columbia	1	5	5	Scrape of PDOH measles webpage	2
-2026-10-02	Franklin	1	5	5	Scrape of PDOH measles webpage	2
-2026-10-02	Huntingdon	1	5	5	Scrape of PDOH measles webpage	2
-2026-10-02	Indiana	1	18	18	Scrape of PDOH measles webpage	2
-2026-10-02	Jefferson	2	44	44	Scrape of PDOH measles webpage	2
-2026-10-02	Lancaster	10	391	383	Scrape of PDOH measles webpage	2
-2026-10-02	McKean	2	11	11	Scrape of PDOH measles webpage	2
-2026-10-02	Mifflin	1	117	117	Scrape of PDOH measles webpage	2
-2026-10-02	Warren	2	10	10	Scrape of PDOH measles webpage	2
-2026-10-14	Allegheny	2	2	2	Scrape of PDOH measles webpage	2
-2026-10-14	Armstrong	1	3	3	Scrape of PDOH measles webpage	2
-2026-10-14	Centre	10	31	31	Scrape of PDOH measles webpage	2
-2026-10-14	Chester	7	90	89	Scrape of PDOH measles webpage	2
-2026-10-14	Clarion	3	12	12	Scrape of PDOH measles webpage	2
-2026-10-14	Clearfield	14	47	47	Scrape of PDOH measles webpage	2
-2026-10-14	Clinton	18	34	34	Scrape of PDOH measles webpage	2
-2026-10-14	Forest	2	2	2	Scrape of PDOH measles webpage	2
-2026-10-14	Franklin	3	8	8	Scrape of PDOH measles webpage	2
-2026-10-14	Huntingdon	2	7	7	Scrape of PDOH measles webpage	2
-2026-10-14	Indiana	16	34	34	Scrape of PDOH measles webpage	2
-2026-10-14	Jefferson	20	64	64	Scrape of PDOH measles webpage	2
-2026-10-14	Juniata	12	12	12	Scrape of PDOH measles webpage	2
-2026-10-14	Lancaster	52	443	435	Scrape of PDOH measles webpage	2
-2026-10-14	Lycoming	1	5	5	Scrape of PDOH measles webpage	2
-2026-10-14	McKean	1	12	12	Scrape of PDOH measles webpage	2
-2026-10-14	Mercer	4	24	24	Scrape of PDOH measles webpage	2
-2026-10-14	Mifflin	66	183	183	Scrape of PDOH measles webpage	2
-2026-10-14	Montour	1	4	4	Scrape of PDOH measles webpage	2
-2026-10-14	Schuylkill	1	2	2	Scrape of PDOH measles webpage	2
-2026-10-14	Snyder	7	48	48	Scrape of PDOH measles webpage	2
-2026-10-14	Warren	2	12	12	Scrape of PDOH measles webpage	2
-2026-10-16	Berks	1	7	7	Scrape of PDOH measles webpage	2
-2026-10-16	Blair	1	1	1	Scrape of PDOH measles webpage	2
-2026-10-16	Cambria	1	2	2	Scrape of PDOH measles webpage	2
-2026-10-16	Centre	1	32	32	Scrape of PDOH measles webpage	2
-2026-10-16	Chester	1	91	90	Scrape of PDOH measles webpage	2
-2026-10-16	Clinton	1	35	35	Scrape of PDOH measles webpage	2
-2026-10-16	Dauphin	3	10	10	Scrape of PDOH measles webpage	2
-2026-10-16	Elk	1	7	7	Scrape of PDOH measles webpage	2
-2026-10-16	Franklin	1	9	9	Scrape of PDOH measles webpage	2
-2026-10-16	Indiana	4	38	38	Scrape of PDOH measles webpage	2
-2026-10-16	Jefferson	1	65	65	Scrape of PDOH measles webpage	2
-2026-10-16	Lancaster	9	452	444	Scrape of PDOH measles webpage	2
-2026-10-16	Mifflin	10	193	193	Scrape of PDOH measles webpage	2
-2026-10-16	Schuylkill	1	3	3	Scrape of PDOH measles webpage	2
-2026-10-16	Snyder	2	50	50	Scrape of PDOH measles webpage	2
-2026-10-19	Centre	1	33	33	Scrape of PDOH measles webpage	2
-2026-10-19	Clarion	3	15	15	Scrape of PDOH measles webpage	2
-2026-10-19	Clearfield	1	48	48	Scrape of PDOH measles webpage	2
-2026-10-19	Elk	1	8	8	Scrape of PDOH measles webpage	2
-2026-10-19	Indiana	1	39	39	Scrape of PDOH measles webpage	2
-2026-10-19	Jefferson	10	75	75	Scrape of PDOH measles webpage	2
-2026-10-19	Lancaster	3	455	447	Scrape of PDOH measles webpage	2
-2026-10-19	McKean	5	17	17	Scrape of PDOH measles webpage	2
-2026-10-19	Mifflin	1	194	194	Scrape of PDOH measles webpage	2
-2026-10-19	Warren	1	13	13	Scrape of PDOH measles webpage	2
-2026-10-19	York	1	34	34	Scrape of PDOH measles webpage	2
-2026-10-21	Centre	4	37	37	Scrape of PDOH measles webpage	2
-2026-10-21	Chester	1	92	91	Scrape of PDOH measles webpage	2
-2026-10-21	Clarion	1	16	16	Scrape of PDOH measles webpage	2
-2026-10-21	Clinton	1	36	36	Scrape of PDOH measles webpage	2
-2026-10-21	Crawford	1	1	1	Scrape of PDOH measles webpage	2
-2026-10-21	Indiana	3	42	42	Scrape of PDOH measles webpage	2
-2026-10-21	Jefferson	3	78	78	Scrape of PDOH measles webpage	2
-2026-10-21	Lancaster	12	467	459	Scrape of PDOH measles webpage	2
-2026-10-21	Mifflin	-1	193	193	Scrape of PDOH measles webpage	2
-2026-10-21	Northumberland	1	10	10	Scrape of PDOH measles webpage	2
-2026-10-21	Schuylkill	4	7	7	Scrape of PDOH measles webpage	2
-2026-10-21	Washington	1	1	1	Scrape of PDOH measles webpage	2
-2026-10-23	Cambria	4	6	6	Scrape of PDOH measles webpage	2
-2026-10-23	Centre	1	38	38	Scrape of PDOH measles webpage	2
-2026-10-23	Chester	1	93	92	Scrape of PDOH measles webpage	2
-2026-10-23	Clarion	2	18	18	Scrape of PDOH measles webpage	2
-2026-10-23	Dauphin	1	11	11	Scrape of PDOH measles webpage	2
-2026-10-23	Elk	1	9	9	Scrape of PDOH measles webpage	2
-2026-10-23	Forest	-2	0	0	Scrape of PDOH measles webpage	2
-2026-10-23	Franklin	1	10	10	Scrape of PDOH measles webpage	2
-2026-10-23	Jefferson	2	80	80	Scrape of PDOH measles webpage	2
-2026-10-23	Lancaster	7	474	466	Scrape of PDOH measles webpage	2
-2026-10-23	Northumberland	1	11	11	Scrape of PDOH measles webpage	2
-2026-10-26	Blair	1	2	2	Scrape of PDOH measles webpage	2
-2026-10-26	Centre	2	40	40	Scrape of PDOH measles webpage	2
-2026-10-26	Clarion	1	19	19	Scrape of PDOH measles webpage	2
-2026-10-26	Clearfield	1	49	49	Scrape of PDOH measles webpage	2
-2026-10-26	Clinton	3	39	39	Scrape of PDOH measles webpage	2
-2026-10-26	Cumberland	1	2	2	Scrape of PDOH measles webpage	2
-2026-10-26	Franklin	2	12	12	Scrape of PDOH measles webpage	2
-2026-10-26	Huntingdon	1	8	8	Scrape of PDOH measles webpage	2
-2026-10-26	Indiana	1	43	43	Scrape of PDOH measles webpage	2
-2026-10-26	Jefferson	2	82	82	Scrape of PDOH measles webpage	2
-2026-10-26	Lancaster	4	478	470	Scrape of PDOH measles webpage	2
-2026-10-26	Lycoming	1	6	6	Scrape of PDOH measles webpage	2
-2026-10-26	Mifflin	1	194	194	Scrape of PDOH measles webpage	2
-2026-10-26	Northumberland	1	12	12	Scrape of PDOH measles webpage	2
-2026-10-28	Centre	1	41	41	Scrape of PDOH measles webpage	2
-2026-10-28	Clarion	3	22	22	Scrape of PDOH measles webpage	2
-2026-10-28	Clinton	2	41	41	Scrape of PDOH measles webpage	2
-2026-10-28	Indiana	5	48	48	Scrape of PDOH measles webpage	2
-2026-10-28	Jefferson	5	87	87	Scrape of PDOH measles webpage	2
-2026-10-28	Lancaster	9	487	479	Scrape of PDOH measles webpage	2
-2026-10-28	Lebanon	1	22	22	Scrape of PDOH measles webpage	2
-2026-10-28	Mercer	3	27	27	Scrape of PDOH measles webpage	2
-2026-10-28	Mifflin	4	198	198	Scrape of PDOH measles webpage	2
-2026-10-28	Northumberland	1	13	13	Scrape of PDOH measles webpage	2
-2026-10-28	Snyder	2	52	52	Scrape of PDOH measles webpage	2
-2026-10-28	Union	1	19	19	Scrape of PDOH measles webpage	2
-2026-10-28	York	1	35	35	Scrape of PDOH measles webpage	2
-2026-10-30	Clarion	2	24	24	Scrape of PDOH measles webpage	2
-2026-10-30	Elk	1	10	10	Scrape of PDOH measles webpage	2
-2026-10-30	Indiana	4	52	52	Scrape of PDOH measles webpage	2
-2026-10-30	Jefferson	1	88	88	Scrape of PDOH measles webpage	2
-2026-10-30	Lancaster	6	493	485	Scrape of PDOH measles webpage	2
-2026-10-30	Lycoming	1	7	7	Scrape of PDOH measles webpage	2
-2026-10-30	McKean	1	18	18	Scrape of PDOH measles webpage	2
-2026-10-30	Mercer	1	28	28	Scrape of PDOH measles webpage	2
-2026-10-30	Mifflin	7	205	205	Scrape of PDOH measles webpage	2
-2026-10-30	Warren	4	17	17	Scrape of PDOH measles webpage	2
-2026-11-03	Clearfield	1	50	50	Scrape of PDOH measles webpage	2
-2026-11-03	Jefferson	1	89	89	Scrape of PDOH measles webpage	2
-2026-11-03	Lancaster	3	496	488	Scrape of PDOH measles webpage	2
-2026-11-03	Mercer	1	29	29	Scrape of PDOH measles webpage	2
-2026-11-03	Northumberland	1	14	14	Scrape of PDOH measles webpage	2
-2026-11-04	Armstrong	1	4	4	Scrape of PDOH measles webpage	2
-2026-11-04	Butler	2	2	2	Scrape of PDOH measles webpage	2
-2026-11-04	Chester	1	94	93	Scrape of PDOH measles webpage	2
-2026-11-04	Clearfield	1	51	51	Scrape of PDOH measles webpage	2
-2026-11-04	Clinton	1	42	42	Scrape of PDOH measles webpage	2
-2026-11-04	Cumberland	1	3	3	Scrape of PDOH measles webpage	2
-2026-11-04	Dauphin	5	16	16	Scrape of PDOH measles webpage	2
-2026-11-04	Indiana	7	59	59	Scrape of PDOH measles webpage	2
-2026-11-04	Jefferson	3	92	92	Scrape of PDOH measles webpage	2
-2026-11-04	Lancaster	8	504	496	Scrape of PDOH measles webpage	2
-2026-11-04	Lycoming	1	8	8	Scrape of PDOH measles webpage	2
-2026-11-04	McKean	1	19	19	Scrape of PDOH measles webpage	2
-2026-11-04	Warren	2	19	19	Scrape of PDOH measles webpage	2
-2026-11-06	Blair	1	3	3	Scrape of PDOH measles webpage	2
-2026-11-06	Butler	3	5	5	Scrape of PDOH measles webpage	2
-2026-11-06	Clarion	1	25	25	Scrape of PDOH measles webpage	2
-2026-11-06	Clinton	4	46	46	Scrape of PDOH measles webpage	2
-2026-11-06	Franklin	1	13	13	Scrape of PDOH measles webpage	2
-2026-11-06	Huntingdon	1	9	9	Scrape of PDOH measles webpage	2
-2026-11-06	Indiana	2	61	61	Scrape of PDOH measles webpage	2
-2026-11-06	Jefferson	2	94	94	Scrape of PDOH measles webpage	2
-2026-11-06	Lancaster	4	508	500	Scrape of PDOH measles webpage	2
-2026-11-06	York	1	36	36	Scrape of PDOH measles webpage	2
-2026-11-09	Berks	1	8	8	Scrape of PDOH measles webpage	2
-2026-11-09	Clarion	1	26	26	Scrape of PDOH measles webpage	2
-2026-11-09	Clinton	6	52	52	Scrape of PDOH measles webpage	2
-2026-11-09	Indiana	1	62	62	Scrape of PDOH measles webpage	2
-2026-11-09	Jefferson	1	95	95	Scrape of PDOH measles webpage	2
-2026-11-09	Lancaster	6	514	506	Scrape of PDOH measles webpage	2
-2026-11-09	Perry	1	5	5	Scrape of PDOH measles webpage	2
-2026-11-09	Union	1	20	20	Scrape of PDOH measles webpage	2
-2026-11-13	Bucks	1	1	1	Scrape of PDOH measles webpage	2
-2026-11-13	Centre	2	43	43	Scrape of PDOH measles webpage	2
-2026-11-13	Chester	2	96	95	Scrape of PDOH measles webpage	2
-2026-11-13	Clinton	2	54	54	Scrape of PDOH measles webpage	2
-2026-11-13	Crawford	1	2	2	Scrape of PDOH measles webpage	2
-2026-11-13	Dauphin	1	17	17	Scrape of PDOH measles webpage	2
-2026-11-13	Indiana	3	65	65	Scrape of PDOH measles webpage	2
-2026-11-13	Jefferson	6	101	101	Scrape of PDOH measles webpage	2
-2026-11-13	Lancaster	14	528	520	Scrape of PDOH measles webpage	2
-2026-11-13	Mercer	1	30	30	Scrape of PDOH measles webpage	2
-2026-11-13	Warren	2	21	21	Scrape of PDOH measles webpage	2
-2026-11-13	York	2	38	38	Scrape of PDOH measles webpage	2
-2026-11-17	Berks	1	9	9	Scrape of PDOH measles webpage	2
-2026-11-17	Centre	1	44	44	Scrape of PDOH measles webpage	2
-2026-11-17	Crawford	2	4	4	Scrape of PDOH measles webpage	2
-2026-11-17	Jefferson	1	102	102	Scrape of PDOH measles webpage	2
-2026-11-17	Lancaster	7	535	527	Scrape of PDOH measles webpage	2
-2026-11-17	Lebanon	1	23	23	Scrape of PDOH measles webpage	2
-2026-11-17	Lycoming	4	12	12	Scrape of PDOH measles webpage	2
-2026-11-17	York	2	40	40	Scrape of PDOH measles webpage	2
-2026-11-19	Berks	1	10	10	Scrape of PDOH measles webpage	2
-2026-11-19	Centre	3	47	47	Scrape of PDOH measles webpage	2
-2026-11-19	Chester	1	97	96	Scrape of PDOH measles webpage	2
-2026-11-19	Clarion	1	27	27	Scrape of PDOH measles webpage	2
-2026-11-19	Clinton	2	56	56	Scrape of PDOH measles webpage	2
-2026-11-19	Crawford	2	6	6	Scrape of PDOH measles webpage	2
-2026-11-19	Dauphin	3	20	20	Scrape of PDOH measles webpage	2
-2026-11-19	Franklin	1	14	14	Scrape of PDOH measles webpage	2
-2026-11-19	Jefferson	3	105	105	Scrape of PDOH measles webpage	2
-2026-11-19	Lancaster	10	545	537	Scrape of PDOH measles webpage	2
-2026-11-19	Mercer	1	31	31	Scrape of PDOH measles webpage	2
-2026-11-20	Centre	3	50	50	Scrape of PDOH measles webpage	2
-2026-11-20	Chester	3	100	99	Scrape of PDOH measles webpage	2
-2026-11-20	Clinton	3	59	59	Scrape of PDOH measles webpage	2
-2026-11-20	Crawford	4	10	10	Scrape of PDOH measles webpage	2
-2026-11-20	Dauphin	1	21	21	Scrape of PDOH measles webpage	2
-2026-11-20	Franklin	1	15	15	Scrape of PDOH measles webpage	2
-2026-11-20	Indiana	2	67	67	Scrape of PDOH measles webpage	2
-2026-11-20	Jefferson	7	112	112	Scrape of PDOH measles webpage	2
-2026-11-20	Lancaster	12	557	549	Scrape of PDOH measles webpage	2
-2026-11-20	Lycoming	1	13	13	Scrape of PDOH measles webpage	2
-2026-11-20	Mercer	1	32	32	Scrape of PDOH measles webpage	2
-2026-11-20	Northumberland	1	15	15	Scrape of PDOH measles webpage	2
-2026-11-20	Schuylkill	1	8	8	Scrape of PDOH measles webpage	2
-2026-11-20	Warren	1	22	22	Scrape of PDOH measles webpage	2
-2026-11-20	York	1	41	41	Scrape of PDOH measles webpage	2
-2026-11-24	Blair	1	4	4	Scrape of PDOH measles webpage	2
-2026-11-24	Chester	1	101	100	Scrape of PDOH measles webpage	2
-2026-11-24	Crawford	1	11	11	Scrape of PDOH measles webpage	2
-2026-11-24	Indiana	1	68	68	Scrape of PDOH measles webpage	2
-2026-11-24	Jefferson	2	114	114	Scrape of PDOH measles webpage	2
-2026-11-24	Lancaster	1	558	550	Scrape of PDOH measles webpage	2
-2026-11-25	Blair	2	6	6	Scrape of PDOH measles webpage	2
-2026-11-25	Chester	1	102	101	Scrape of PDOH measles webpage	2
-2026-11-25	Crawford	5	16	16	Scrape of PDOH measles webpage	2
-2026-11-25	Dauphin	8	29	29	Scrape of PDOH measles webpage	2
-2026-11-25	Indiana	1	69	69	Scrape of PDOH measles webpage	2
-2026-11-25	Lancaster	13	571	563	Scrape of PDOH measles webpage	2
-2026-11-25	Lycoming	3	16	16	Scrape of PDOH measles webpage	2
-2026-11-25	Mifflin	4	209	209	Scrape of PDOH measles webpage	2
-2026-11-25	Snyder	1	53	53	Scrape of PDOH measles webpage	2
-2026-11-25	York	3	44	44	Scrape of PDOH measles webpage	2
-2026-12-01	Chester	7	109	108	Scrape of PDOH measles webpage	2
-2026-12-01	Clinton	1	60	60	Scrape of PDOH measles webpage	2
-2026-12-01	Crawford	2	18	18	Scrape of PDOH measles webpage	2
-2026-12-01	Dauphin	1	30	30	Scrape of PDOH measles webpage	2
-2026-12-01	Franklin	1	16	16	Scrape of PDOH measles webpage	2
-2026-12-01	Jefferson	1	115	115	Scrape of PDOH measles webpage	2
-2026-12-01	Juniata	1	13	13	Scrape of PDOH measles webpage	2
-2026-12-01	Lancaster	10	581	573	Scrape of PDOH measles webpage	2
-2026-12-01	Mifflin	1	210	210	Scrape of PDOH measles webpage	2
-2026-12-01	Perry	1	6	6	Scrape of PDOH measles webpage	2
-2026-12-01	Union	1	21	21	Scrape of PDOH measles webpage	2
-2026-12-01	Warren	1	23	23	Scrape of PDOH measles webpage	2
+date	county	new_cases	cumulative_cases	source
+2026-01-30	Lancaster	5	5	https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/2026%20HAN/2026-817-2-3-ADV-%20Measles.pdf
+2026-02-04	Montgomery	1	1	
+2026-02-12	Lancaster	1	6	
+2026-02-12	Chester	1	1	
+2026-02-24	Lancaster	1	7	
+2026-02-24	Montgomery	2	3	
+2026-02-26	Lancaster	1	8	
+2026-04-23	Lebanon	1	1	https://www.inquirer.com/health/measles-lebanon-county-pennsylvania-vaccination-rates-20260506.html
+2026-04-27	Lancaster	2	10	https://lancasteronline.com/news/ephrata/2-ephrata-mennonite-school-students-diagnosed-with-measles-have-since-recovered/article_4f7cb1c3-4520-4518-bb6f-2069f2a39e72.html
+2026-04-30	Lebanon	2	3	
+2026-05-06	Lebanon	8	11	
+2026-05-07	Lebanon	1	12	
+2026-05-15	Lancaster	3	13	https://www.inquirer.com/health/measles-outbreak-pennsylvania-lebanon-lancaster-berks-counties-cases-20260515.html
+2026-05-15	Berks	1	1	https://www.inquirer.com/health/measles-outbreak-pennsylvania-lebanon-lancaster-berks-counties-cases-20260515.html
+2026-05-22	Lebanon	2	14	https://www.inquirer.com/health/measles-outbreak-pennsylvania-cases-20260522.html
+2026-05-22	Lancaster	1	14	https://www.inquirer.com/health/measles-outbreak-pennsylvania-cases-20260522.html
+2026-05-22	Dauphin	1	1	https://www.inquirer.com/health/measles-outbreak-pennsylvania-cases-20260522.html
+2026-05-26	Lancaster	3	17	PDOH Email
+2026-05-29	Lancaster	1	18	PDOH Email
+2026-06-02	Lancaster	5	23	PDOH Email
+2026-06-02	Dauphin	1	2	PDOH Email
+2026-06-03	Lancaster	6	29	PDOH Email
+2026-06-05	Lebanon	5	19	PDOH Email
+2026-06-05	Lancaster	5	34	PDOH Email
+2026-06-08	Lancaster	2	36	Scrape of PDOH measles webpage
+2026-06-12	Lancaster	3	39	Scrape of PDOH measles webpage
+2026-06-15	Lancaster	1	40	Scrape of PDOH measles webpage
+2026-06-17	Lebanon	1	20	Scrape of PDOH measles webpage
+2026-06-22	Berks	1	2	Scrape of PDOH measles webpage
+2026-06-22	Lancaster	4	44	Scrape of PDOH measles webpage
+2026-06-22	York	1	1	Scrape of PDOH measles webpage
+2026-06-24	Lancaster	2	46	Scrape of PDOH measles webpage
+2026-06-24	Northumberland	6	6	Manual correction — missed by scraper, confirmed via PDOH
+2026-06-26	Lancaster	3	49	Scrape of PDOH measles webpage
+2026-06-29	Chester	1	2	Scrape of PDOH measles webpage
+2026-06-29	Lancaster	2	51	Scrape of PDOH measles webpage
+2026-07-01	Chester	1	3	Scrape of PDOH measles webpage
+2026-07-01	York	1	2	Scrape of PDOH measles webpage
+2026-07-06	Berks	1	3	Scrape of PDOH measles webpage
+2026-07-06	Lancaster	5	56	Scrape of PDOH measles webpage
+2026-07-08	Chester	2	5	Scrape of PDOH measles webpage
+2026-07-08	Lancaster	4	60	Scrape of PDOH measles webpage
+2026-07-24	Berks	1	4	Scrape of PDOH measles webpage
+2026-07-24	Chester	9	14	Scrape of PDOH measles webpage
+2026-07-24	Indiana	1	1	Scrape of PDOH measles webpage
+2026-07-24	Lancaster	23	83	Scrape of PDOH measles webpage
+2026-07-24	Mifflin	1	1	Scrape of PDOH measles webpage
+2026-07-24	Snyder	1	1	Scrape of PDOH measles webpage
+2026-07-24	York	2	4	Scrape of PDOH measles webpage
+2026-07-27	Lancaster	1	84	Scrape of PDOH measles webpage
+2026-07-27	York	2	6	Scrape of PDOH measles webpage
+2026-07-29	Bedford	1	1	Scrape of PDOH measles webpage
+2026-07-29	Chester	3	17	Scrape of PDOH measles webpage
+2026-07-29	Indiana	2	3	Scrape of PDOH measles webpage
+2026-07-29	Lancaster	8	92	Scrape of PDOH measles webpage
+2026-07-29	Northumberland	1	7	Scrape of PDOH measles webpage
+2026-07-29	Perry	1	1	Scrape of PDOH measles webpage
+2026-07-31	Chester	2	19	Scrape of PDOH measles webpage
+2026-07-31	Lancaster	6	98	Scrape of PDOH measles webpage
+2026-07-31	York	1	7	Scrape of PDOH measles webpage
+2026-08-03	Chester	1	20	Scrape of PDOH measles webpage
+2026-08-03	Lancaster	6	104	Scrape of PDOH measles webpage
+2026-08-03	Lehigh	2	2	Scrape of PDOH measles webpage
+2026-08-05	Centre	1	1	Scrape of PDOH measles webpage
+2026-08-05	Chester	1	21	Scrape of PDOH measles webpage
+2026-08-05	Clarion	1	1	Scrape of PDOH measles webpage
+2026-08-05	Jefferson	1	1	Scrape of PDOH measles webpage
+2026-08-05	Lancaster	12	116	Scrape of PDOH measles webpage
+2026-08-05	Mifflin	3	4	Scrape of PDOH measles webpage
+2026-08-05	Perry	3	4	Scrape of PDOH measles webpage
+2026-08-05	Snyder	1	2	Scrape of PDOH measles webpage
+2026-08-05	York	3	10	Scrape of PDOH measles webpage
+2026-08-07	Centre	1	2	Scrape of PDOH measles webpage
+2026-08-07	Chester	1	22	Scrape of PDOH measles webpage
+2026-08-07	Jefferson	2	3	Scrape of PDOH measles webpage
+2026-08-07	Lancaster	16	132	Scrape of PDOH measles webpage
+2026-08-07	Mifflin	2	6	Scrape of PDOH measles webpage
+2026-08-07	York	2	12	Scrape of PDOH measles webpage
+2026-08-10	Chester	1	23	Scrape of PDOH measles webpage
+2026-08-10	Clearfield	2	2	Scrape of PDOH measles webpage
+2026-08-10	Jefferson	1	4	Scrape of PDOH measles webpage
+2026-08-10	Lancaster	1	133	Scrape of PDOH measles webpage
+2026-08-10	Snyder	1	3	Scrape of PDOH measles webpage
+2026-08-12	Centre	1	3	Scrape of PDOH measles webpage
+2026-08-12	Chester	3	26	Scrape of PDOH measles webpage
+2026-08-12	Clarion	1	2	Scrape of PDOH measles webpage
+2026-08-12	Clearfield	1	3	Scrape of PDOH measles webpage
+2026-08-12	Huntingdon	1	1	Scrape of PDOH measles webpage
+2026-08-12	Lancaster	12	145	Scrape of PDOH measles webpage
+2026-08-12	Mifflin	5	11	Scrape of PDOH measles webpage
+2026-08-12	York	2	14	Scrape of PDOH measles webpage
+2026-08-14	Centre	3	6	Scrape of PDOH measles webpage
+2026-08-14	Chester	11	37	Scrape of PDOH measles webpage
+2026-08-14	Clearfield	1	4	Scrape of PDOH measles webpage
+2026-08-14	Dauphin	1	3	Scrape of PDOH measles webpage
+2026-08-14	Indiana	1	4	Scrape of PDOH measles webpage
+2026-08-14	Lancaster	16	161	Scrape of PDOH measles webpage
+2026-08-14	Mifflin	3	14	Scrape of PDOH measles webpage
+2026-08-14	Snyder	1	4	Scrape of PDOH measles webpage
+2026-08-14	York	1	15	Scrape of PDOH measles webpage
+2026-08-17	Centre	1	7	Scrape of PDOH measles webpage
+2026-08-17	Columbia	1	1	Scrape of PDOH measles webpage
+2026-08-17	Jefferson	2	6	Scrape of PDOH measles webpage
+2026-08-17	Lancaster	1	162	Scrape of PDOH measles webpage
+2026-08-17	Lycoming	1	1	Scrape of PDOH measles webpage
+2026-08-17	Mifflin	3	17	Scrape of PDOH measles webpage
+2026-08-17	Snyder	2	6	Scrape of PDOH measles webpage
+2026-08-19	Bedford	1	2	Scrape of PDOH measles webpage
+2026-08-19	Centre	3	10	Scrape of PDOH measles webpage
+2026-08-19	Chester	1	38	Scrape of PDOH measles webpage
+2026-08-19	Clearfield	3	7	Scrape of PDOH measles webpage
+2026-08-19	Clinton	1	1	Scrape of PDOH measles webpage
+2026-08-19	Elk	1	1	Scrape of PDOH measles webpage
+2026-08-19	Indiana	4	8	Scrape of PDOH measles webpage
+2026-08-19	Jefferson	1	7	Scrape of PDOH measles webpage
+2026-08-19	Lancaster	5	167	Scrape of PDOH measles webpage
+2026-08-19	Lebanon	1	21	Scrape of PDOH measles webpage
+2026-08-19	Mercer	1	1	Scrape of PDOH measles webpage
+2026-08-19	Mifflin	2	19	Scrape of PDOH measles webpage
+2026-08-19	Snyder	6	12	Scrape of PDOH measles webpage
+2026-08-19	Somerset	1	1	Scrape of PDOH measles webpage
+2026-08-19	Union	1	1	Scrape of PDOH measles webpage
+2026-08-19	Warren	1	1	Scrape of PDOH measles webpage
+2026-08-21	Centre	3	13	Scrape of PDOH measles webpage
+2026-08-21	Chester	3	41	Scrape of PDOH measles webpage
+2026-08-21	Clearfield	1	8	Scrape of PDOH measles webpage
+2026-08-21	Elk	3	4	Scrape of PDOH measles webpage
+2026-08-21	Jefferson	4	11	Scrape of PDOH measles webpage
+2026-08-21	Lancaster	14	181	Scrape of PDOH measles webpage
+2026-08-21	Mifflin	6	25	Scrape of PDOH measles webpage
+2026-08-21	Snyder	1	13	Scrape of PDOH measles webpage
+2026-08-21	Somerset	2	3	Scrape of PDOH measles webpage
+2026-08-21	Venango	1	1	Scrape of PDOH measles webpage
+2026-08-21	Warren	1	2	Scrape of PDOH measles webpage
+2026-08-24	Centre	1	14	Scrape of PDOH measles webpage
+2026-08-24	Clearfield	1	9	Scrape of PDOH measles webpage
+2026-08-24	Clinton	1	2	Scrape of PDOH measles webpage
+2026-08-24	Jefferson	1	12	Scrape of PDOH measles webpage
+2026-08-24	Lancaster	4	185	Scrape of PDOH measles webpage
+2026-08-24	Mercer	1	2	Scrape of PDOH measles webpage
+2026-08-24	Mifflin	4	29	Scrape of PDOH measles webpage
+2026-08-24	Potter	1	1	Scrape of PDOH measles webpage
+2026-08-26	Jefferson	3	15	Scrape of PDOH measles webpage
+2026-08-26	Lancaster	12	197	Scrape of PDOH measles webpage
+2026-08-26	Lycoming	1	2	Scrape of PDOH measles webpage
+2026-08-26	Mifflin	8	37	Scrape of PDOH measles webpage
+2026-08-26	Snyder	4	17	Scrape of PDOH measles webpage
+2026-08-26	Somerset	1	4	Scrape of PDOH measles webpage
+2026-08-26	Warren	1	3	Scrape of PDOH measles webpage
+2026-08-26	Westmoreland	1	1	Scrape of PDOH measles webpage
+2026-08-28	Centre	1	15	Scrape of PDOH measles webpage
+2026-08-28	Chester	2	43	Scrape of PDOH measles webpage
+2026-08-28	Franklin	1	1	Scrape of PDOH measles webpage
+2026-08-28	Jefferson	1	16	Scrape of PDOH measles webpage
+2026-08-28	Lancaster	13	210	Scrape of PDOH measles webpage
+2026-08-28	Lycoming	1	3	Scrape of PDOH measles webpage
+2026-08-28	Mercer	1	3	Scrape of PDOH measles webpage
+2026-08-28	Mifflin	6	43	Scrape of PDOH measles webpage
+2026-08-28	Potter	3	4	Scrape of PDOH measles webpage
+2026-08-28	Snyder	4	21	Scrape of PDOH measles webpage
+2026-08-28	Union	1	2	Scrape of PDOH measles webpage
+2026-08-28	York	2	17	Scrape of PDOH measles webpage
+2026-08-31	Adams	1	1	Scrape of PDOH measles webpage
+2026-08-31	Chester	7	50	Scrape of PDOH measles webpage
+2026-08-31	Clearfield	1	10	Scrape of PDOH measles webpage
+2026-08-31	Cumberland	1	1	Scrape of PDOH measles webpage
+2026-08-31	Franklin	1	2	Scrape of PDOH measles webpage
+2026-08-31	Jefferson	2	18	Scrape of PDOH measles webpage
+2026-08-31	Lancaster	17	227	Scrape of PDOH measles webpage
+2026-08-31	Montour	1	1	Scrape of PDOH measles webpage
+2026-08-31	Snyder	1	22	Scrape of PDOH measles webpage
+2026-08-31	Somerset	1	5	Scrape of PDOH measles webpage
+2026-08-31	Union	2	4	Scrape of PDOH measles webpage
+2026-08-31	York	2	19	Scrape of PDOH measles webpage
+2026-09-02	Armstrong	1	1	Scrape of PDOH measles webpage
+2026-09-02	Centre	2	17	Scrape of PDOH measles webpage
+2026-09-02	Chester	2	52	Scrape of PDOH measles webpage
+2026-09-02	Clarion	1	3	Scrape of PDOH measles webpage
+2026-09-02	Clearfield	2	12	Scrape of PDOH measles webpage
+2026-09-02	Dauphin	1	4	Scrape of PDOH measles webpage
+2026-09-02	Indiana	1	9	Scrape of PDOH measles webpage
+2026-09-02	Jefferson	5	23	Scrape of PDOH measles webpage
+2026-09-02	Lancaster	15	242	Scrape of PDOH measles webpage
+2026-09-02	McKean	2	2	Scrape of PDOH measles webpage
+2026-09-02	Mercer	1	4	Scrape of PDOH measles webpage
+2026-09-02	Mifflin	6	49	Scrape of PDOH measles webpage
+2026-09-02	Snyder	1	23	Scrape of PDOH measles webpage
+2026-09-02	Somerset	1	6	Scrape of PDOH measles webpage
+2026-09-02	Warren	1	4	Scrape of PDOH measles webpage
+2026-09-02	York	1	20	Scrape of PDOH measles webpage
+2026-09-04	Cambria	1	1	Scrape of PDOH measles webpage
+2026-09-04	Chester	4	56	Scrape of PDOH measles webpage
+2026-09-04	Clarion	2	5	Scrape of PDOH measles webpage
+2026-09-04	Clinton	2	4	Scrape of PDOH measles webpage
+2026-09-04	Indiana	1	10	Scrape of PDOH measles webpage
+2026-09-04	Jefferson	1	24	Scrape of PDOH measles webpage
+2026-09-04	Lancaster	4	246	Scrape of PDOH measles webpage
+2026-09-04	McKean	1	3	Scrape of PDOH measles webpage
+2026-09-04	Mifflin	8	57	Scrape of PDOH measles webpage
+2026-09-04	Potter	2	6	Scrape of PDOH measles webpage
+2026-09-04	Snyder	1	24	Scrape of PDOH measles webpage
+2026-09-04	Somerset	6	12	Scrape of PDOH measles webpage
+2026-09-04	Warren	2	6	Scrape of PDOH measles webpage
+2026-09-04	York	2	22	Scrape of PDOH measles webpage
+2026-09-08	Lancaster	6	252	Scrape of PDOH measles webpage
+2026-09-08	McKean	1	4	Scrape of PDOH measles webpage
+2026-09-08	Mifflin	9	66	Scrape of PDOH measles webpage
+2026-09-08	York	1	23	Scrape of PDOH measles webpage
+2026-09-09	Chester	3	59	Scrape of PDOH measles webpage
+2026-09-09	Clearfield	1	13	Scrape of PDOH measles webpage
+2026-09-09	Lancaster	16	268	Scrape of PDOH measles webpage
+2026-09-09	Mifflin	3	69	Scrape of PDOH measles webpage
+2026-09-09	Northumberland	1	8	Scrape of PDOH measles webpage
+2026-09-09	Snyder	3	27	Scrape of PDOH measles webpage
+2026-09-09	Somerset	1	13	Scrape of PDOH measles webpage
+2026-09-09	Union	1	5	Scrape of PDOH measles webpage
+2026-09-09	York	1	24	Scrape of PDOH measles webpage
+2026-09-11	Centre	1	18	Scrape of PDOH measles webpage
+2026-09-11	Chester	6	65	Scrape of PDOH measles webpage
+2026-09-11	Clearfield	3	16	Scrape of PDOH measles webpage
+2026-09-11	Indiana	1	11	Scrape of PDOH measles webpage
+2026-09-11	Jefferson	2	26	Scrape of PDOH measles webpage
+2026-09-11	Lancaster	27	295	Scrape of PDOH measles webpage
+2026-09-11	McKean	4	8	Scrape of PDOH measles webpage
+2026-09-11	Mifflin	5	74	Scrape of PDOH measles webpage
+2026-09-11	Union	2	7	Scrape of PDOH measles webpage
+2026-09-11	Warren	1	7	Scrape of PDOH measles webpage
+2026-09-14	Bradford	1	1	Scrape of PDOH measles webpage
+2026-09-14	Centre	1	19	Scrape of PDOH measles webpage
+2026-09-14	Clearfield	3	19	Scrape of PDOH measles webpage
+2026-09-14	Columbia	1	2	Scrape of PDOH measles webpage
+2026-09-14	Dauphin	1	5	Scrape of PDOH measles webpage
+2026-09-14	Huntingdon	1	2	Scrape of PDOH measles webpage
+2026-09-14	Jefferson	2	28	Scrape of PDOH measles webpage
+2026-09-14	Lancaster	1	296	Scrape of PDOH measles webpage
+2026-09-14	Mifflin	5	79	Scrape of PDOH measles webpage
+2026-09-14	Snyder	1	28	Scrape of PDOH measles webpage
+2026-09-16	Chester	2	67	Scrape of PDOH measles webpage
+2026-09-16	Clarion	1	6	Scrape of PDOH measles webpage
+2026-09-16	Dauphin	1	6	Scrape of PDOH measles webpage
+2026-09-16	Franklin	1	3	Scrape of PDOH measles webpage
+2026-09-16	Jefferson	1	29	Scrape of PDOH measles webpage
+2026-09-16	Lancaster	20	316	Scrape of PDOH measles webpage
+2026-09-16	McKean	1	9	Scrape of PDOH measles webpage
+2026-09-16	Mercer	2	6	Scrape of PDOH measles webpage
+2026-09-16	Mifflin	4	83	Scrape of PDOH measles webpage
+2026-09-16	Montour	1	2	Scrape of PDOH measles webpage
+2026-09-16	Snyder	3	31	Scrape of PDOH measles webpage
+2026-09-16	York	1	25	Scrape of PDOH measles webpage
+2026-09-18	Chester	5	72	Scrape of PDOH measles webpage
+2026-09-18	Clinton	1	5	Scrape of PDOH measles webpage
+2026-09-18	Dauphin	1	7	Scrape of PDOH measles webpage
+2026-09-18	Indiana	3	14	Scrape of PDOH measles webpage
+2026-09-18	Jefferson	3	32	Scrape of PDOH measles webpage
+2026-09-18	Lancaster	8	324	Scrape of PDOH measles webpage
+2026-09-18	Mercer	1	7	Scrape of PDOH measles webpage
+2026-09-18	Mifflin	10	93	Scrape of PDOH measles webpage
+2026-09-18	Snyder	4	35	Scrape of PDOH measles webpage
+2026-09-21	Berks	1	5	Scrape of PDOH measles webpage
+2026-09-21	Chester	4	76	Scrape of PDOH measles webpage
+2026-09-21	Clarion	1	7	Scrape of PDOH measles webpage
+2026-09-21	Huntingdon	1	3	Scrape of PDOH measles webpage
+2026-09-21	Jefferson	1	33	Scrape of PDOH measles webpage
+2026-09-21	Mercer	8	15	Scrape of PDOH measles webpage
+2026-09-21	Schuylkill	1	1	Scrape of PDOH measles webpage
+2026-09-21	Snyder	1	36	Scrape of PDOH measles webpage
+2026-09-21	Union	1	8	Scrape of PDOH measles webpage
+2026-09-21	Warren	1	8	Scrape of PDOH measles webpage
+2026-09-21	York	7	32	Scrape of PDOH measles webpage
+2026-09-23	Armstrong	1	2	Scrape of PDOH measles webpage
+2026-09-23	Chester	2	78	Scrape of PDOH measles webpage
+2026-09-23	Clearfield	3	22	Scrape of PDOH measles webpage
+2026-09-23	Jefferson	3	36	Scrape of PDOH measles webpage
+2026-09-23	Lancaster	18	342	Scrape of PDOH measles webpage
+2026-09-23	Lycoming	1	4	Scrape of PDOH measles webpage
+2026-09-23	Mifflin	1	94	Scrape of PDOH measles webpage
+2026-09-23	Snyder	3	39	Scrape of PDOH measles webpage
+2026-09-23	Union	8	16	Scrape of PDOH measles webpage
+2026-09-23	Westmoreland	1	2	Scrape of PDOH measles webpage
+2026-09-25	Chester	4	82	Scrape of PDOH measles webpage
+2026-09-25	Clarion	1	8	Scrape of PDOH measles webpage
+2026-09-25	Clearfield	4	26	Scrape of PDOH measles webpage
+2026-09-25	Clinton	1	6	Scrape of PDOH measles webpage
+2026-09-25	Columbia	2	4	Scrape of PDOH measles webpage
+2026-09-25	Elk	2	6	Scrape of PDOH measles webpage
+2026-09-25	Franklin	1	4	Scrape of PDOH measles webpage
+2026-09-25	Jefferson	5	41	Scrape of PDOH measles webpage
+2026-09-25	Lancaster	17	359	Scrape of PDOH measles webpage
+2026-09-25	Mercer	3	18	Scrape of PDOH measles webpage
+2026-09-25	Mifflin	8	102	Scrape of PDOH measles webpage
+2026-09-25	Montour	1	3	Scrape of PDOH measles webpage
+2026-09-25	Northumberland	1	9	Scrape of PDOH measles webpage
+2026-09-25	Snyder	3	42	Scrape of PDOH measles webpage
+2026-09-25	Somerset	1	14	Scrape of PDOH measles webpage
+2026-09-25	Union	1	17	Scrape of PDOH measles webpage
+2026-09-28	Chester	1	83	Scrape of PDOH measles webpage
+2026-09-28	Clearfield	2	28	Scrape of PDOH measles webpage
+2026-09-28	Huntingdon	1	4	Scrape of PDOH measles webpage
+2026-09-28	Lancaster	4	363	Scrape of PDOH measles webpage
+2026-09-28	Mercer	1	19	Scrape of PDOH measles webpage
+2026-09-28	Mifflin	4	106	Scrape of PDOH measles webpage
+2026-09-30	Centre	2	21	Scrape of PDOH measles webpage
+2026-09-30	Clearfield	2	30	Scrape of PDOH measles webpage
+2026-09-30	Clinton	2	8	Scrape of PDOH measles webpage
+2026-09-30	Indiana	3	17	Scrape of PDOH measles webpage
+2026-09-30	Jefferson	1	42	Scrape of PDOH measles webpage
+2026-09-30	Lancaster	18	381	Scrape of PDOH measles webpage
+2026-09-30	Mercer	1	20	Scrape of PDOH measles webpage
+2026-09-30	Mifflin	10	116	Scrape of PDOH measles webpage
+2026-09-30	Union	1	18	Scrape of PDOH measles webpage
+2026-09-30	York	1	33	Scrape of PDOH measles webpage
+2026-09-30	Snyder	-1	41	Scrape of PDOH measles webpage
+2026-10-02	Berks	1	6	Scrape of PDOH measles webpage
+2026-10-02	Clarion	1	9	Scrape of PDOH measles webpage
+2026-10-02	Clearfield	3	33	Scrape of PDOH measles webpage
+2026-10-02	Clinton	8	16	Scrape of PDOH measles webpage
+2026-10-02	Columbia	1	5	Scrape of PDOH measles webpage
+2026-10-02	Franklin	1	5	Scrape of PDOH measles webpage
+2026-10-02	Huntingdon	1	5	Scrape of PDOH measles webpage
+2026-10-02	Indiana	1	18	Scrape of PDOH measles webpage
+2026-10-02	Jefferson	2	44	Scrape of PDOH measles webpage
+2026-10-02	Lancaster	10	391	Scrape of PDOH measles webpage
+2026-10-02	McKean	2	11	Scrape of PDOH measles webpage
+2026-10-02	Mifflin	1	117	Scrape of PDOH measles webpage
+2026-10-02	Warren	2	10	Scrape of PDOH measles webpage
+2026-10-14	Allegheny	2	2	Scrape of PDOH measles webpage
+2026-10-14	Armstrong	1	3	Scrape of PDOH measles webpage
+2026-10-14	Centre	10	31	Scrape of PDOH measles webpage
+2026-10-14	Chester	7	90	Scrape of PDOH measles webpage
+2026-10-14	Clarion	3	12	Scrape of PDOH measles webpage
+2026-10-14	Clearfield	14	47	Scrape of PDOH measles webpage
+2026-10-14	Clinton	18	34	Scrape of PDOH measles webpage
+2026-10-14	Forest	2	2	Scrape of PDOH measles webpage
+2026-10-14	Franklin	3	8	Scrape of PDOH measles webpage
+2026-10-14	Huntingdon	2	7	Scrape of PDOH measles webpage
+2026-10-14	Indiana	16	34	Scrape of PDOH measles webpage
+2026-10-14	Jefferson	20	64	Scrape of PDOH measles webpage
+2026-10-14	Juniata	12	12	Scrape of PDOH measles webpage
+2026-10-14	Lancaster	52	443	Scrape of PDOH measles webpage
+2026-10-14	Lycoming	1	5	Scrape of PDOH measles webpage
+2026-10-14	McKean	1	12	Scrape of PDOH measles webpage
+2026-10-14	Mercer	4	24	Scrape of PDOH measles webpage
+2026-10-14	Mifflin	66	183	Scrape of PDOH measles webpage
+2026-10-14	Montour	1	4	Scrape of PDOH measles webpage
+2026-10-14	Schuylkill	1	2	Scrape of PDOH measles webpage
+2026-10-14	Snyder	7	48	Scrape of PDOH measles webpage
+2026-10-14	Warren	2	12	Scrape of PDOH measles webpage
+2026-10-16	Berks	1	7	Scrape of PDOH measles webpage
+2026-10-16	Blair	1	1	Scrape of PDOH measles webpage
+2026-10-16	Cambria	1	2	Scrape of PDOH measles webpage
+2026-10-16	Centre	1	32	Scrape of PDOH measles webpage
+2026-10-16	Chester	1	91	Scrape of PDOH measles webpage
+2026-10-16	Clinton	1	35	Scrape of PDOH measles webpage
+2026-10-16	Dauphin	3	10	Scrape of PDOH measles webpage
+2026-10-16	Elk	1	7	Scrape of PDOH measles webpage
+2026-10-16	Franklin	1	9	Scrape of PDOH measles webpage
+2026-10-16	Indiana	4	38	Scrape of PDOH measles webpage
+2026-10-16	Jefferson	1	65	Scrape of PDOH measles webpage
+2026-10-16	Lancaster	9	452	Scrape of PDOH measles webpage
+2026-10-16	Mifflin	10	193	Scrape of PDOH measles webpage
+2026-10-16	Schuylkill	1	3	Scrape of PDOH measles webpage
+2026-10-16	Snyder	2	50	Scrape of PDOH measles webpage
+2026-10-19	Centre	1	33	Scrape of PDOH measles webpage
+2026-10-19	Clarion	3	15	Scrape of PDOH measles webpage
+2026-10-19	Clearfield	1	48	Scrape of PDOH measles webpage
+2026-10-19	Elk	1	8	Scrape of PDOH measles webpage
+2026-10-19	Indiana	1	39	Scrape of PDOH measles webpage
+2026-10-19	Jefferson	10	75	Scrape of PDOH measles webpage
+2026-10-19	Lancaster	3	455	Scrape of PDOH measles webpage
+2026-10-19	McKean	5	17	Scrape of PDOH measles webpage
+2026-10-19	Mifflin	1	194	Scrape of PDOH measles webpage
+2026-10-19	Warren	1	13	Scrape of PDOH measles webpage
+2026-10-19	York	1	34	Scrape of PDOH measles webpage
+2026-10-21	Centre	4	37	Scrape of PDOH measles webpage
+2026-10-21	Chester	1	92	Scrape of PDOH measles webpage
+2026-10-21	Clarion	1	16	Scrape of PDOH measles webpage
+2026-10-21	Clinton	1	36	Scrape of PDOH measles webpage
+2026-10-21	Crawford	1	1	Scrape of PDOH measles webpage
+2026-10-21	Indiana	3	42	Scrape of PDOH measles webpage
+2026-10-21	Jefferson	3	78	Scrape of PDOH measles webpage
+2026-10-21	Lancaster	12	467	Scrape of PDOH measles webpage
+2026-10-21	Mifflin	-1	193	Scrape of PDOH measles webpage
+2026-10-21	Northumberland	1	10	Scrape of PDOH measles webpage
+2026-10-21	Schuylkill	4	7	Scrape of PDOH measles webpage
+2026-10-21	Washington	1	1	Scrape of PDOH measles webpage
+2026-10-23	Cambria	4	6	Scrape of PDOH measles webpage
+2026-10-23	Centre	1	38	Scrape of PDOH measles webpage
+2026-10-23	Chester	1	93	Scrape of PDOH measles webpage
+2026-10-23	Clarion	2	18	Scrape of PDOH measles webpage
+2026-10-23	Dauphin	1	11	Scrape of PDOH measles webpage
+2026-10-23	Elk	1	9	Scrape of PDOH measles webpage
+2026-10-23	Forest	-2	0	Scrape of PDOH measles webpage
+2026-10-23	Franklin	1	10	Scrape of PDOH measles webpage
+2026-10-23	Jefferson	2	80	Scrape of PDOH measles webpage
+2026-10-23	Lancaster	7	474	Scrape of PDOH measles webpage
+2026-10-23	Northumberland	1	11	Scrape of PDOH measles webpage
+2026-10-26	Blair	1	2	Scrape of PDOH measles webpage
+2026-10-26	Centre	2	40	Scrape of PDOH measles webpage
+2026-10-26	Clarion	1	19	Scrape of PDOH measles webpage
+2026-10-26	Clearfield	1	49	Scrape of PDOH measles webpage
+2026-10-26	Clinton	3	39	Scrape of PDOH measles webpage
+2026-10-26	Cumberland	1	2	Scrape of PDOH measles webpage
+2026-10-26	Franklin	2	12	Scrape of PDOH measles webpage
+2026-10-26	Huntingdon	1	8	Scrape of PDOH measles webpage
+2026-10-26	Indiana	1	43	Scrape of PDOH measles webpage
+2026-10-26	Jefferson	2	82	Scrape of PDOH measles webpage
+2026-10-26	Lancaster	4	478	Scrape of PDOH measles webpage
+2026-10-26	Lycoming	1	6	Scrape of PDOH measles webpage
+2026-10-26	Mifflin	1	194	Scrape of PDOH measles webpage
+2026-10-26	Northumberland	1	12	Scrape of PDOH measles webpage
+2026-10-28	Centre	1	41	Scrape of PDOH measles webpage
+2026-10-28	Clarion	3	22	Scrape of PDOH measles webpage
+2026-10-28	Clinton	2	41	Scrape of PDOH measles webpage
+2026-10-28	Indiana	5	48	Scrape of PDOH measles webpage
+2026-10-28	Jefferson	5	87	Scrape of PDOH measles webpage
+2026-10-28	Lancaster	9	487	Scrape of PDOH measles webpage
+2026-10-28	Lebanon	1	22	Scrape of PDOH measles webpage
+2026-10-28	Mercer	3	27	Scrape of PDOH measles webpage
+2026-10-28	Mifflin	4	198	Scrape of PDOH measles webpage
+2026-10-28	Northumberland	1	13	Scrape of PDOH measles webpage
+2026-10-28	Snyder	2	52	Scrape of PDOH measles webpage
+2026-10-28	Union	1	19	Scrape of PDOH measles webpage
+2026-10-28	York	1	35	Scrape of PDOH measles webpage
+2026-10-30	Clarion	2	24	Scrape of PDOH measles webpage
+2026-10-30	Elk	1	10	Scrape of PDOH measles webpage
+2026-10-30	Indiana	4	52	Scrape of PDOH measles webpage
+2026-10-30	Jefferson	1	88	Scrape of PDOH measles webpage
+2026-10-30	Lancaster	6	493	Scrape of PDOH measles webpage
+2026-10-30	Lycoming	1	7	Scrape of PDOH measles webpage
+2026-10-30	McKean	1	18	Scrape of PDOH measles webpage
+2026-10-30	Mercer	1	28	Scrape of PDOH measles webpage
+2026-10-30	Mifflin	7	205	Scrape of PDOH measles webpage
+2026-10-30	Warren	4	17	Scrape of PDOH measles webpage
+2026-11-03	Clearfield	1	50	Scrape of PDOH measles webpage
+2026-11-03	Jefferson	1	89	Scrape of PDOH measles webpage
+2026-11-03	Lancaster	3	496	Scrape of PDOH measles webpage
+2026-11-03	Mercer	1	29	Scrape of PDOH measles webpage
+2026-11-03	Northumberland	1	14	Scrape of PDOH measles webpage
+2026-11-04	Armstrong	1	4	Scrape of PDOH measles webpage
+2026-11-04	Butler	2	2	Scrape of PDOH measles webpage
+2026-11-04	Chester	1	94	Scrape of PDOH measles webpage
+2026-11-04	Clearfield	1	51	Scrape of PDOH measles webpage
+2026-11-04	Clinton	1	42	Scrape of PDOH measles webpage
+2026-11-04	Cumberland	1	3	Scrape of PDOH measles webpage
+2026-11-04	Dauphin	5	16	Scrape of PDOH measles webpage
+2026-11-04	Indiana	7	59	Scrape of PDOH measles webpage
+2026-11-04	Jefferson	3	92	Scrape of PDOH measles webpage
+2026-11-04	Lancaster	8	504	Scrape of PDOH measles webpage
+2026-11-04	Lycoming	1	8	Scrape of PDOH measles webpage
+2026-11-04	McKean	1	19	Scrape of PDOH measles webpage
+2026-11-04	Warren	2	19	Scrape of PDOH measles webpage
+2026-11-06	Blair	1	3	Scrape of PDOH measles webpage
+2026-11-06	Butler	3	5	Scrape of PDOH measles webpage
+2026-11-06	Clarion	1	25	Scrape of PDOH measles webpage
+2026-11-06	Clinton	4	46	Scrape of PDOH measles webpage
+2026-11-06	Franklin	1	13	Scrape of PDOH measles webpage
+2026-11-06	Huntingdon	1	9	Scrape of PDOH measles webpage
+2026-11-06	Indiana	2	61	Scrape of PDOH measles webpage
+2026-11-06	Jefferson	2	94	Scrape of PDOH measles webpage
+2026-11-06	Lancaster	4	508	Scrape of PDOH measles webpage
+2026-11-06	York	1	36	Scrape of PDOH measles webpage
+2026-11-09	Berks	1	8	Scrape of PDOH measles webpage
+2026-11-09	Clarion	1	26	Scrape of PDOH measles webpage
+2026-11-09	Clinton	6	52	Scrape of PDOH measles webpage
+2026-11-09	Indiana	1	62	Scrape of PDOH measles webpage
+2026-11-09	Jefferson	1	95	Scrape of PDOH measles webpage
+2026-11-09	Lancaster	6	514	Scrape of PDOH measles webpage
+2026-11-09	Perry	1	5	Scrape of PDOH measles webpage
+2026-11-09	Union	1	20	Scrape of PDOH measles webpage
+2026-11-13	Bucks	1	1	Scrape of PDOH measles webpage
+2026-11-13	Centre	2	43	Scrape of PDOH measles webpage
+2026-11-13	Chester	2	96	Scrape of PDOH measles webpage
+2026-11-13	Clinton	2	54	Scrape of PDOH measles webpage
+2026-11-13	Crawford	1	2	Scrape of PDOH measles webpage
+2026-11-13	Dauphin	1	17	Scrape of PDOH measles webpage
+2026-11-13	Indiana	3	65	Scrape of PDOH measles webpage
+2026-11-13	Jefferson	6	101	Scrape of PDOH measles webpage
+2026-11-13	Lancaster	14	528	Scrape of PDOH measles webpage
+2026-11-13	Mercer	1	30	Scrape of PDOH measles webpage
+2026-11-13	Warren	2	21	Scrape of PDOH measles webpage
+2026-11-13	York	2	38	Scrape of PDOH measles webpage
+2026-11-17	Berks	1	9	Scrape of PDOH measles webpage
+2026-11-17	Centre	1	44	Scrape of PDOH measles webpage
+2026-11-17	Crawford	2	4	Scrape of PDOH measles webpage
+2026-11-17	Jefferson	1	102	Scrape of PDOH measles webpage
+2026-11-17	Lancaster	7	535	Scrape of PDOH measles webpage
+2026-11-17	Lebanon	1	23	Scrape of PDOH measles webpage
+2026-11-17	Lycoming	4	12	Scrape of PDOH measles webpage
+2026-11-17	York	2	40	Scrape of PDOH measles webpage
+2026-11-19	Berks	1	10	Scrape of PDOH measles webpage
+2026-11-19	Centre	3	47	Scrape of PDOH measles webpage
+2026-11-19	Chester	1	97	Scrape of PDOH measles webpage
+2026-11-19	Clarion	1	27	Scrape of PDOH measles webpage
+2026-11-19	Clinton	2	56	Scrape of PDOH measles webpage
+2026-11-19	Crawford	2	6	Scrape of PDOH measles webpage
+2026-11-19	Dauphin	3	20	Scrape of PDOH measles webpage
+2026-11-19	Franklin	1	14	Scrape of PDOH measles webpage
+2026-11-19	Jefferson	3	105	Scrape of PDOH measles webpage
+2026-11-19	Lancaster	10	545	Scrape of PDOH measles webpage
+2026-11-19	Mercer	1	31	Scrape of PDOH measles webpage
+2026-11-20	Centre	3	50	Scrape of PDOH measles webpage
+2026-11-20	Chester	3	100	Scrape of PDOH measles webpage
+2026-11-20	Clinton	3	59	Scrape of PDOH measles webpage
+2026-11-20	Crawford	4	10	Scrape of PDOH measles webpage
+2026-11-20	Dauphin	1	21	Scrape of PDOH measles webpage
+2026-11-20	Franklin	1	15	Scrape of PDOH measles webpage
+2026-11-20	Indiana	2	67	Scrape of PDOH measles webpage
+2026-11-20	Jefferson	7	112	Scrape of PDOH measles webpage
+2026-11-20	Lancaster	12	557	Scrape of PDOH measles webpage
+2026-11-20	Lycoming	1	13	Scrape of PDOH measles webpage
+2026-11-20	Mercer	1	32	Scrape of PDOH measles webpage
+2026-11-20	Northumberland	1	15	Scrape of PDOH measles webpage
+2026-11-20	Schuylkill	1	8	Scrape of PDOH measles webpage
+2026-11-20	Warren	1	22	Scrape of PDOH measles webpage
+2026-11-20	York	1	41	Scrape of PDOH measles webpage
+2026-11-24	Blair	1	4	Scrape of PDOH measles webpage
+2026-11-24	Chester	1	101	Scrape of PDOH measles webpage
+2026-11-24	Crawford	1	11	Scrape of PDOH measles webpage
+2026-11-24	Indiana	1	68	Scrape of PDOH measles webpage
+2026-11-24	Jefferson	2	114	Scrape of PDOH measles webpage
+2026-11-24	Lancaster	1	558	Scrape of PDOH measles webpage
+2026-11-25	Blair	2	6	Scrape of PDOH measles webpage
+2026-11-25	Chester	1	102	Scrape of PDOH measles webpage
+2026-11-25	Crawford	5	16	Scrape of PDOH measles webpage
+2026-11-25	Dauphin	8	29	Scrape of PDOH measles webpage
+2026-11-25	Indiana	1	69	Scrape of PDOH measles webpage
+2026-11-25	Lancaster	13	571	Scrape of PDOH measles webpage
+2026-11-25	Lycoming	3	16	Scrape of PDOH measles webpage
+2026-11-25	Mifflin	4	209	Scrape of PDOH measles webpage
+2026-11-25	Snyder	1	53	Scrape of PDOH measles webpage
+2026-11-25	York	3	44	Scrape of PDOH measles webpage
+2026-12-01	Chester	7	109	Scrape of PDOH measles webpage
+2026-12-01	Clinton	1	60	Scrape of PDOH measles webpage
+2026-12-01	Crawford	2	18	Scrape of PDOH measles webpage
+2026-12-01	Dauphin	1	30	Scrape of PDOH measles webpage
+2026-12-01	Franklin	1	16	Scrape of PDOH measles webpage
+2026-12-01	Jefferson	1	115	Scrape of PDOH measles webpage
+2026-12-01	Juniata	1	13	Scrape of PDOH measles webpage
+2026-12-01	Lancaster	10	581	Scrape of PDOH measles webpage
+2026-12-01	Mifflin	1	210	Scrape of PDOH measles webpage
+2026-12-01	Perry	1	6	Scrape of PDOH measles webpage
+2026-12-01	Union	1	21	Scrape of PDOH measles webpage
+2026-12-01	Warren	1	23	Scrape of PDOH measles webpage
