@@ -177,12 +177,14 @@
 
 // Counties the DOH dashboard's "Community Transmission" tab flags as having
 // active local spread (as opposed to a case tied to travel or a known
-// contact) — pulled by hand from that tab, since the daily scraper doesn't
-// walk it yet. Update alongside caseData when the dashboard's figure moves.
+// contact). The scraper rewrites this block on every run.
+/* SCRAPER-TRANSMISSION-START */
 const TRANSMISSION_COUNTIES = [
-  "Centre", "Chester", "Clearfield", "Indiana",
-  "Jefferson", "Lancaster", "Mifflin", "Snyder", "York"
+  "Centre", "Chester", "Clarion", "Clearfield", "Clinton", "Dauphin",
+  "Elk", "Franklin", "Indiana", "Jefferson", "Lancaster", "Lycoming",
+  "Mercer", "Mifflin", "Snyder", "Union", "Warren", "York"
 ];
+/* SCRAPER-TRANSMISSION-END */
 
 const countyCount = Object.keys(caseData).length;
 document.getElementById('dw-title').textContent =
