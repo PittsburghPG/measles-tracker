@@ -783,10 +783,17 @@ find_age_group_visual <- function(exploration) {
       select <- sv$prototypeQuery$Select
       if (is.null(select)) next
 
-      is_age_visual <- any(vapply(select, function(s) {
+      # Must group by age AND sum a case count. The Hospitalizations tab has
+      # an agegrp chart too (summing hosptotal/total); it comes first in the
+      # report, and matching on agegrp alone picked it up from Oct 23, 2026.
+      has_agegrp <- any(vapply(select, function(s) {
         identical(tryCatch(s$Column$Property, error = function(e) NULL), "agegrp")
       }, logical(1)))
-      if (is_age_visual) return(vc)
+      sums_count <- any(vapply(select, function(s) {
+        prop <- tryCatch(s$Aggregation$Expression$Column$Property, error = function(e) NULL)
+        !is.null(prop) && identical(tolower(prop), "count")
+      }, logical(1)))
+      if (has_agegrp && sums_count) return(vc)
     }
   }
   NULL
@@ -1445,6 +1452,17 @@ tryCatch({
   # here shouldn't roll back the county/weekly/hospitalization updates above.
   tryCatch({
     age_snapshot   <- fetch_age_group_snapshot(pbi_ctx)
+
+    # Sanity check against the county total: the two tables normally agree
+    # within a couple of cases, so a big gap means we've read the wrong chart.
+    age_total    <- sum(age_snapshot$count)
+    county_total <- sum(updated$new_cases, na.rm = TRUE)
+    if (abs(age_total - county_total) > max(10, 0.05 * county_total)) {
+      stop(sprintf(
+        "age-group total (%d) is far from the county total (%d) — not recording; check find_age_group_visual()",
+        age_total, county_total
+      ))
+    }
     existing_age   <- load_age_group_tsv(AGE_GROUP_TSV)
     new_age_rows   <- build_new_age_group_rows(age_snapshot, existing_age)
 
