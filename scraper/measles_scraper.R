@@ -28,11 +28,11 @@ suppressPackageStartupMessages({
 # ---------------------------------------------------------------------------
 
 SOURCE_URL          <- "https://www.pa.gov/agencies/health/diseases-conditions/infectious-disease/measles"
-DEFAULT_TSV         <- "data/daily_cases_by_county.tsv"
-WEEKLY_TSV          <- "data/summary_weekly.tsv"
-AGE_GROUP_TSV       <- "data/daily_cases_by_age_group.tsv"
-DAILY_HOSP_TSV      <- "data/daily_hospitalization_by_age_group.tsv"
-SUMMARY_TSV         <- "data/summary_daily.tsv"
+DEFAULT_TSV         <- "data/reported_cases_by_county.tsv"
+WEEKLY_TSV          <- "data/reported_weekly.tsv"
+AGE_GROUP_TSV       <- "data/reported_cases_by_age_group.tsv"
+DAILY_HOSP_TSV      <- "data/reported_hospitalizations_by_age_group.tsv"
+SUMMARY_TSV         <- "data/reported_daily.tsv"
 EPICURVE_TSV        <- "data/epidemic_curve.tsv"
 TSV_COLS            <- c("date", "county", "new_cases", "cumulative_cases", "source")
 BAR_EMBED_HTML      <- "visualizations/cases-by-year-embed.html"
@@ -816,7 +816,7 @@ fetch_age_group_snapshot <- function(ctx) {
 
 # ---------------------------------------------------------------------------
 # Epidemic curve — statewide weekly cases by week of rash onset (as opposed
-# to summary_weekly.tsv, which buckets cases by the day PDOH reported them).
+# to reported_weekly.tsv, which buckets cases by the day PDOH reported them).
 # PDOH revises past weeks as onset dates come in, so each run replaces the
 # whole file with the dashboard's current curve rather than appending to it;
 # git history keeps earlier versions.
@@ -954,15 +954,15 @@ save_tsv_data <- function(df, path) {
   message("Saved ", nrow(df), " rows to '", path, "'")
 }
 
-# summary_weekly.tsv is the full, authoritative weekly record — one row per
+# reported_weekly.tsv is the full, authoritative weekly record — one row per
 # week going back to the start of the outbreak, with `new_cases` synced from
-# daily_cases_by_county.tsv's scrape-date rollup every run, EXCEPT for weeks listed
+# reported_cases_by_county.tsv's scrape-date rollup every run, EXCEPT for weeks listed
 # in ADJUSTED_WEEKS (e.g. a lump-sum catch-up delta after a scraper outage
 # misattributes cases to the wrong week) — those are hand-corrected and
 # never auto-overwritten. `cumulative_cases` is fully derived (a running sum
 # of `new_cases`), so it's recomputed from scratch on every save rather than
 # tracked as independent state — see save_weekly_tsv(). See README.
-# Kept separate from daily_cases_by_county.tsv so that file stays an honest record
+# Kept separate from reported_cases_by_county.tsv so that file stays an honest record
 # of actual scrape dates. See README.
 WEEKLY_TSV_COLS <- c("week_start", "new_cases", "cumulative_cases")
 
@@ -996,9 +996,9 @@ save_weekly_tsv <- function(df, path) {
   message("Saved ", nrow(df), " week(s) to '", path, "'")
 }
 
-# Refresh `new_cases` for every week from daily_cases_by_county.tsv's scrape-date
+# Refresh `new_cases` for every week from reported_cases_by_county.tsv's scrape-date
 # rollup, except weeks in ADJUSTED_WEEKS (hand-corrected, left untouched).
-# Adds a row for any new week that's shown up in daily_cases_by_county.tsv but isn't
+# Adds a row for any new week that's shown up in reported_cases_by_county.tsv but isn't
 # in the weekly file yet.
 sync_weekly_case_counts <- function(weekly_df, daily_df) {
   computed <- daily_df |>
@@ -1025,13 +1025,13 @@ sync_weekly_case_counts <- function(weekly_df, daily_df) {
   weekly_df |> arrange(week_start)
 }
 
-# daily_hospitalization_by_age_group.tsv: statewide hospitalizations per day, one
+# reported_hospitalizations_by_age_group.tsv: statewide hospitalizations per day, one
 # row per category (total / children [under 18] / adult [18+]) — mirroring
 # HOSP_CATEGORY_PROPERTIES above. PDOH's dashboard only exposes a running YTD
 # cumulative total per category (not broken out by day or county), so each
 # scrape run records that total as `cumulative_hospitalizations` and derives
 # `new_hospitalizations` by diffing it against the category's most recent
-# prior day's cumulative total already on record. Unlike daily_cases_by_county.tsv,
+# prior day's cumulative total already on record. Unlike reported_cases_by_county.tsv,
 # this can't be broken out by county.
 DAILY_HOSP_TSV_COLS  <- c("date", "category", "new_hospitalizations", "cumulative_hospitalizations")
 HOSP_CATEGORY_ORDER  <- c("total", "children", "adult")
@@ -1095,18 +1095,18 @@ update_daily_hospitalizations <- function(hosp_df, today, snapshot) {
     bind_rows(bind_rows(new_rows))
 }
 
-# summary_daily.tsv: one row per day PDOH actually reported a change,
-# statewide totals only — a quick-scan complement to daily_cases_by_county.tsv
-# (per-county) and daily_hospitalization_by_age_group.tsv (per-category), which
+# reported_daily.tsv: one row per day PDOH actually reported a change,
+# statewide totals only — a quick-scan complement to reported_cases_by_county.tsv
+# (per-county) and reported_hospitalizations_by_age_group.tsv (per-category), which
 # stay in their long, disaggregated form. A day where neither case count nor
 # hospitalization count moved isn't a real data point — it just means PDOH
 # hadn't published an update yet — so no row is written for it, mirroring
-# daily_cases_by_county.tsv and daily_cases_by_age_group.tsv's "only write a row when
+# reported_cases_by_county.tsv and reported_cases_by_age_group.tsv's "only write a row when
 # something changed" convention. `cumulative_cases` is recomputed from
 # scratch each run as the sum of every `new_cases` ever recorded in
-# daily_cases_by_county.tsv (same "recompute rather than track" approach as
-# summary_weekly.tsv's cumulative_cases), so it can't drift. Hospitalization
-# columns stay blank until daily_hospitalization_by_age_group.tsv's
+# reported_cases_by_county.tsv (same "recompute rather than track" approach as
+# reported_weekly.tsv's cumulative_cases), so it can't drift. Hospitalization
+# columns stay blank until reported_hospitalizations_by_age_group.tsv's
 # "total" category starts recording (Aug 28, 2026); once it has, a row still
 # written because cases changed (but whose hospitalization fetch failed that
 # run) carries its cumulative forward with `new_hospitalizations` of 0, since
@@ -1139,9 +1139,9 @@ save_summary_tsv <- function(df, path) {
   message("Saved ", nrow(df), " row(s) to '", path, "'")
 }
 
-# Upsert today's row into summary_daily.tsv, or leave it unchanged if
+# Upsert today's row into reported_daily.tsv, or leave it unchanged if
 # neither case count nor hospitalization count actually moved today.
-# `case_daily_df` is daily_cases_by_county.tsv's full updated state; `today`'s new
+# `case_daily_df` is reported_cases_by_county.tsv's full updated state; `today`'s new
 # case total is summed directly from it (every county's rows dated today),
 # not passed in as this run's own diff — the scraper can run more than once
 # on the same calendar day (e.g. a manual run followed by the scheduled
@@ -1149,7 +1149,7 @@ save_summary_tsv <- function(df, path) {
 # county.tsv already holds the day's real total from the earlier run.
 # Deriving it fresh from the full file each time, like `cumulative_cases`
 # below, makes this idempotent no matter how many times it runs today.
-# `hosp_df` is daily_hospitalization_by_age_group.tsv's updated state, from which
+# `hosp_df` is reported_hospitalizations_by_age_group.tsv's updated state, from which
 # today's "total" category row (if any) supplies the hospitalization
 # figures.
 update_daily_summary <- function(summary_df, today, case_daily_df, hosp_df) {
@@ -1160,7 +1160,7 @@ update_daily_summary <- function(summary_df, today, case_daily_df, hosp_df) {
   hosp_changed  <- !is.na(new_hosp_today) && new_hosp_today != 0
 
   if (nrow(today_case_rows) == 0 && !hosp_changed) {
-    message("No case or hospitalization change today — summary_daily.tsv unchanged")
+    message("No case or hospitalization change today — reported_daily.tsv unchanged")
     return(summary_df)
   }
 
@@ -1188,8 +1188,8 @@ update_daily_summary <- function(summary_df, today, case_daily_df, hosp_df) {
   summary_df |> filter(date != today) |> bind_rows(today_row)
 }
 
-# daily_cases_by_age_group.tsv: one row per day a given age group's statewide
-# cumulative case count went up, mirroring daily_cases_by_county.tsv's "only write a
+# reported_cases_by_age_group.tsv: one row per day a given age group's statewide
+# cumulative case count went up, mirroring reported_cases_by_county.tsv's "only write a
 # row when the count changes" convention. `cumulative_cases` is the group's
 # statewide YTD total straight off the dashboard for that day; `new_cases` is
 # blank on a group's very first tracked row (there's no prior baseline to
@@ -1429,13 +1429,13 @@ tryCatch({
     message("No new cases — TSV unchanged")
   }
 
-  # Sync summary_weekly.tsv: refresh new_cases from the daily rollup, except
+  # Sync reported_weekly.tsv: refresh new_cases from the daily rollup, except
   # hand-adjusted weeks.
   weekly_tsv <- load_weekly_tsv(WEEKLY_TSV) |>
     sync_weekly_case_counts(updated)
   save_weekly_tsv(weekly_tsv, WEEKLY_TSV)
 
-  # daily_hospitalization_by_age_group.tsv update is non-fatal — if
+  # reported_hospitalizations_by_age_group.tsv update is non-fatal — if
   # it fails, the case-count sync above still gets saved, just without a
   # hospitalization update this run.
   hosp_tsv <- load_daily_hosp_tsv(DAILY_HOSP_TSV)
@@ -1447,9 +1447,9 @@ tryCatch({
     message("WARNING: Hospitalization update failed — ", conditionMessage(e))
   })
 
-  # summary_daily.tsv: statewide quick-scan totals, kept in sync with
-  # whatever just got saved to daily_cases_by_county.tsv and
-  # daily_hospitalization_by_age_group.tsv above (including a failed
+  # reported_daily.tsv: statewide quick-scan totals, kept in sync with
+  # whatever just got saved to reported_cases_by_county.tsv and
+  # reported_hospitalizations_by_age_group.tsv above (including a failed
   # hospitalization update — hosp_tsv still holds its last-saved state then).
   summary_tsv <- load_summary_tsv(SUMMARY_TSV) |>
     update_daily_summary(today, updated, hosp_tsv)
