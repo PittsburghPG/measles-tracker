@@ -618,3 +618,7 @@ date	county	new_cases	cumulative_cases	source
 2026-12-18	Jefferson	4	127	Scrape of PDOH measles webpage
 2026-12-18	Juniata	1	42	Scrape of PDOH measles webpage
 2026-12-18	Lancaster	9	701	Scrape of PDOH measles webpage
+2026-12-22	Adams	-1	2	Scrape of PDOH measles webpage
+2026-12-22	Lancaster	5	706	Scrape of PDOH measles webpage
+2026-12-22	Northumberland	1	17	Scrape of PDOH measles webpage
+2026-12-22	York	1	50	Scrape of PDOH measles webpage
